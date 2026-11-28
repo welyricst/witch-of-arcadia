@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/level.gd" id="1_level"]
+[ext_resource type="Script" path="res://scripts/entity.gd" id="2_entity"]
+
+[node name="Library" type="Node2D"]
+script = ExtResource("1_level")
+width = 1536
+bg_real = "library_real"
+bg_mind = "library_mind"
+bgm = "church"
+rain = true
+ambience = Array[String](["rain_window"])
+ambience_db = Array[float]([-6.0])
+
+[node name="Spawns" type="Node2D" parent="."]
+
+[node name="left" type="Marker2D" parent="Spawns"]
+position = Vector2(60, 372)
+
+[node name="Door" type="Node2D" parent="."]
+position = Vector2(1188, 372)
+script = ExtResource("2_entity")
+id = "door"
+kind = "ob"
+prompt = "ui.go_to"
+prompt_arg = "place.aisle"
+door_to = "aisle:left"
+marker_height = 200.0
+reach = 50.0

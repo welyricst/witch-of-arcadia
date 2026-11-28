@@ -1,0 +1,1419 @@
+{
+ "_说明": [
+  "游戏里的名字对应哪套素材。美术同名替换文件时不用改它。",
+  "ground_y：墙脚线的 y（美术 11/22 交付：原生 124，放大 3 倍是 372，离底 60）。背景按它对齐；坐着的、站在桌子后面的人脚也在这条线上。",
+  "head_at：人物图鉴的头像默认从小人最上面裁一块 26×26；戴高帽子的在这里写从哪里裁（小人原图像素，左上角 x、y）。",
+  "stand_y：站在地上的人脚底的 y。美术 v4.0 的 README：平地角色站在更靠镜头的路面，原生 130，放大 3 倍是 390（不站在墙脚线上）。",
+  "sprites：新交付的小人（单帧待机，原生 64×64，游戏里放大 scale 倍）。旧占位小人的清单还在 art/sprites.json。",
+  "ch：小人。默认按 ch_<名字>_<real 或 mind>_<动作> 找素材；不按这个规律的写明前缀。还没到的人物先用旧占位小人顶着。",
+  "pt：立绘。说话人名字（和文案表“谁说”一致）→ 立绘文件前缀；base_mind 是在阿卡迪亚里用的那一套。没写的人对话框只显示名字。",
+  "pt_height：立绘显示多高（游戏画面像素）。交付的 3 倍图高 672，按一半显示，2 倍窗口下一个原生像素正好占 3 个屏幕像素。",
+  "it：收集物编号 → 图标文件。bgm：背景音乐，成对的曲子写 real 和 mind 两首。",
+  "voice：说话人 → 打字音（audio/sfx/ 里的名字，可以写几条轮流用）。名字里带着某个人的也算他的。voice_default：其余的人和旁白用的通用打字音。",
+  "pt 里每个人可以写 face：小头像从立绘（3 倍图）上裁哪一块 [x, y, 宽, 高]；没写的用 pt_face。"
+ ],
+ "ground_y": 372,
+ "stand_y": 390,
+ "head_at": {
+  "laplace": [
+   18,
+   31
+  ]
+ },
+ "ch_scale": 1.5,
+ "static_anims": [
+  "idle",
+  "sit",
+  "sleepwalk"
+ ],
+ "sprites": {
+  "ch_v04_hero_real_idle": {
+   "file": "ch/ch_v04_hero_real_idle.png",
+   "frames": 1,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 10,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3
+  },
+  "ch_v04_hero_mind_idle": {
+   "file": "ch/ch_v04_hero_mind_idle.png",
+   "frames": 8,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 6.25,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v04_asta_real_idle": {
+   "file": "ch/ch_v04_asta_real_idle.png",
+   "frames": 1,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 10,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3
+  },
+  "ch_v04_enforcer_idle": {
+   "file": "ch/ch_v04_enforcer_idle.png",
+   "frames": 1,
+   "frame_w": 64,
+   "frame_h": 80,
+   "fps": 10,
+   "origin": [
+    32,
+    78
+   ],
+   "loop": true,
+   "scale": 3
+  },
+  "ch_v04_laplace_idle": {
+   "file": "ch/ch_v04_laplace_idle.png",
+   "frames": 1,
+   "frame_w": 64,
+   "frame_h": 80,
+   "fps": 10,
+   "origin": [
+    32,
+    78
+   ],
+   "loop": true,
+   "scale": 3
+  },
+  "ch_v04_hero_mind_walk": {
+   "file": "ch/ch_v04_hero_mind_walk.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 10.0,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_hero_real_idle": {
+   "file": "ch/ch_v05_hero_real_idle.png",
+   "frames": 34,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 10.0,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_asta_real_idle": {
+   "file": "ch/ch_v05_asta_real_idle.png",
+   "frames": 41,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 10.0,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_enforcer_idle": {
+   "file": "ch/ch_v05_enforcer_idle.png",
+   "frames": 37,
+   "frame_w": 64,
+   "frame_h": 80,
+   "fps": 10.0,
+   "origin": [
+    32,
+    78
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_enforcer_terminal_idle": {
+   "file": "ch/ch_v05_enforcer_terminal_idle.png",
+   "frames": 32,
+   "frame_w": 64,
+   "frame_h": 80,
+   "fps": 10.0,
+   "origin": [
+    32,
+    78
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_laplace_idle": {
+   "file": "ch/ch_v05_laplace_idle.png",
+   "frames": 8,
+   "frame_w": 64,
+   "frame_h": 80,
+   "fps": 6.25,
+   "origin": [
+    32,
+    78
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_laplace_fragment_idle": {
+   "file": "ch/ch_v05_laplace_fragment_idle.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 80,
+   "fps": 7.14,
+   "origin": [
+    32,
+    78
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_laplace_sit_idle": {
+   "file": "ch/ch_v05_laplace_sit_idle.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 4.17,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_laplace_stand_idle": {
+   "file": "ch/ch_v05_laplace_stand_idle.png",
+   "frames": 8,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 6.25,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_thomas_real_idle": {
+   "file": "ch/ch_v05_thomas_real_idle.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 5.0,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_pat_real_idle": {
+   "file": "ch/ch_v05_pat_real_idle.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 5.26,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_pat_mind_idle": {
+   "file": "ch/ch_v05_pat_mind_idle.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 4.55,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_narrator_real_idle": {
+   "file": "ch/ch_v05_narrator_real_idle.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 5.0,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_narrator_mind_idle": {
+   "file": "ch/ch_v05_narrator_mind_idle.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 4.55,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_mia_real_idle": {
+   "file": "ch/ch_v05_mia_real_idle.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 5.0,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_mia_mind_idle": {
+   "file": "ch/ch_v05_mia_mind_idle.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 4.55,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_eileen_real_idle": {
+   "file": "ch/ch_v05_eileen_real_idle.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 4.55,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_eileen_mind_idle": {
+   "file": "ch/ch_v05_eileen_mind_idle.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 5.0,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_noah_real_idle": {
+   "file": "ch/ch_v05_noah_real_idle.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 5.0,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_noah_mind_idle": {
+   "file": "ch/ch_v05_noah_mind_idle.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 5.0,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_outreach_real_idle": {
+   "file": "ch/ch_v05_outreach_real_idle.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 4.35,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_outreach_mind_idle": {
+   "file": "ch/ch_v05_outreach_mind_idle.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 5.0,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_deacon_real_idle": {
+   "file": "ch/ch_v05_deacon_real_idle.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 4.17,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_deacon_mind_idle": {
+   "file": "ch/ch_v05_deacon_mind_idle.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 4.35,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_resident_a_real_idle": {
+   "file": "ch/ch_v05_resident_a_real_idle.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 4.55,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_resident_b_real_idle": {
+   "file": "ch/ch_v05_resident_b_real_idle.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 4.17,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_resident_b_mind_idle": {
+   "file": "ch/ch_v05_resident_b_mind_idle.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 4.76,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_resident_c_real_idle": {
+   "file": "ch/ch_v05_resident_c_real_idle.png",
+   "frames": 1,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 10,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3
+  },
+  "ch_v05_resident_c_mind_idle": {
+   "file": "ch/ch_v05_resident_c_mind_idle.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 5.0,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_unconscious_real_idle": {
+   "file": "ch/ch_v05_unconscious_real_idle.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 2.78,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_crowd_a_real_idle": {
+   "file": "ch/ch_v05_crowd_a_real_idle.png",
+   "frames": 1,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 10,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": false
+  },
+  "ch_v05_crowd_a_mind_idle": {
+   "file": "ch/ch_v05_crowd_a_mind_idle.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 3.57,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": false
+  },
+  "ch_v05_crowd_b_real_idle": {
+   "file": "ch/ch_v05_crowd_b_real_idle.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 4.35,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": false
+  },
+  "ch_v05_crowd_b_mind_idle": {
+   "file": "ch/ch_v05_crowd_b_mind_idle.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 3.57,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": false
+  },
+  "ch_v05_crowd_c_real_idle": {
+   "file": "ch/ch_v05_crowd_c_real_idle.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 4.55,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": false
+  },
+  "ch_v05_crowd_c_mind_idle": {
+   "file": "ch/ch_v05_crowd_c_mind_idle.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 3.57,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": false
+  },
+  "ch_v06_samuel_idle": {
+   "file": "ch/ch_v06_samuel_idle.png",
+   "frames": 3,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 3.12,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v06_samuel_explain": {
+   "file": "ch/ch_v06_samuel_explain.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 3.12,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": false,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v06_laplace_student_idle": {
+   "file": "ch/ch_v06_laplace_student_idle.png",
+   "frames": 3,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 3.12,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v06_laplace_student_listen": {
+   "file": "ch/ch_v06_laplace_student_listen.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 3.12,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": false,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v06_laplace_researcher_idle": {
+   "file": "ch/ch_v06_laplace_researcher_idle.png",
+   "frames": 3,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 3.12,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v06_laplace_researcher_hover": {
+   "file": "ch/ch_v06_laplace_researcher_hover.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 3.12,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": false,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v06_laplace_researcher_cross": {
+   "file": "ch/ch_v06_laplace_researcher_cross.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 3.12,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": false,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v06_asta_past_idle": {
+   "file": "ch/ch_v06_asta_past_idle.png",
+   "frames": 3,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 3.12,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v06_asta_past_slam": {
+   "file": "ch/ch_v06_asta_past_slam.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 8.33,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": false,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_deacon_real_walk": {
+   "file": "ch/ch_v05_deacon_real_walk.png",
+   "frames": 8,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 12.5,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_deacon_mind_walk": {
+   "file": "ch/ch_v05_deacon_mind_walk.png",
+   "frames": 8,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 11.11,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_hero_real_run": {
+   "file": "ch/ch_v05_hero_real_run.png",
+   "frames": 8,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 13.33,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_hero_real_jump": {
+   "file": "ch/ch_v05_hero_real_jump.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 11.11,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": false,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_hero_real_fall": {
+   "file": "ch/ch_v05_hero_real_fall.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 7.14,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": false,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v04_hero_mind_run": {
+   "file": "ch/ch_v04_hero_mind_run.png",
+   "frames": 8,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 13.33,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v04_hero_mind_jump": {
+   "file": "ch/ch_v04_hero_mind_jump.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 11.11,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": false,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v04_hero_mind_fall": {
+   "file": "ch/ch_v04_hero_mind_fall.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 7.14,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": false,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_laplace_breakdown": {
+   "file": "ch/ch_v05_laplace_breakdown.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 80,
+   "fps": 11.11,
+   "origin": [
+    32,
+    78
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_laplace_dais_idle": {
+   "file": "ch/ch_v05_laplace_dais_idle.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 80,
+   "fps": 4.55,
+   "origin": [
+    32,
+    78
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v06_samuel_phantom_idle": {
+   "file": "ch/ch_v06_samuel_phantom_idle.png",
+   "frames": 1,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 6.25,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": false,
+   "scale": 3,
+   "live": true
+  },
+  "fx_drone_far": {
+   "file": "fx/fx_drone_far.png",
+   "frames": 4,
+   "frame_w": 16,
+   "frame_h": 8,
+   "fps": 10.0,
+   "origin": [
+    8,
+    4
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "fx_drone": {
+   "file": "fx/fx_drone.png",
+   "frames": 4,
+   "frame_w": 32,
+   "frame_h": 24,
+   "fps": 10.0,
+   "origin": [
+    16,
+    12
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "fx_drone_far_hit": {
+   "file": "fx/fx_drone_far_hit.png",
+   "frames": 3,
+   "frame_w": 24,
+   "frame_h": 24,
+   "fps": 10.0,
+   "origin": [
+    12,
+    12
+   ],
+   "loop": false,
+   "scale": 3,
+   "live": true
+  },
+  "fx_drone_hit": {
+   "file": "fx/fx_drone_hit.png",
+   "frames": 3,
+   "frame_w": 32,
+   "frame_h": 24,
+   "fps": 10.0,
+   "origin": [
+    16,
+    12
+   ],
+   "loop": false,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_laplace_sit_despair_idle": {
+   "file": "ch/ch_v05_laplace_sit_despair_idle.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 4.55,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_laplace_witch_despair_idle": {
+   "file": "ch/ch_v05_laplace_witch_despair_idle.png",
+   "frames": 4,
+   "frame_w": 64,
+   "frame_h": 80,
+   "fps": 4.35,
+   "origin": [
+    32,
+    78
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_hero_real_walk": {
+   "file": "ch/ch_v05_hero_real_walk.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 10.0,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_asta_real_walk": {
+   "file": "ch/ch_v05_asta_real_walk.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 10.0,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_enforcer_walk": {
+   "file": "ch/ch_v05_enforcer_walk.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 80,
+   "fps": 10.0,
+   "origin": [
+    32,
+    78
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_enforcer_terminal_walk": {
+   "file": "ch/ch_v05_enforcer_terminal_walk.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 80,
+   "fps": 10.0,
+   "origin": [
+    32,
+    78
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_laplace_walk": {
+   "file": "ch/ch_v05_laplace_walk.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 80,
+   "fps": 10.0,
+   "origin": [
+    32,
+    78
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v05_laplace_stand_walk": {
+   "file": "ch/ch_v05_laplace_stand_walk.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 10.0,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  },
+  "ch_v06_asta_past_walk": {
+   "file": "ch/ch_v06_asta_past_walk.png",
+   "frames": 6,
+   "frame_w": 64,
+   "frame_h": 64,
+   "fps": 5.0,
+   "origin": [
+    32,
+    62
+   ],
+   "loop": true,
+   "scale": 3,
+   "live": true
+  }
+ },
+ "ch": {
+  "hero": {
+   "real": "ch_v05_hero_real",
+   "mind": "ch_v04_hero_mind"
+  },
+  "asta": {
+   "real": "ch_v05_asta_real"
+  },
+  "enforcer": {
+   "real": "ch_v05_enforcer",
+   "mind": "ch_v05_enforcer"
+  },
+  "laplace": {
+   "real": "ch_v05_laplace",
+   "mind": "ch_v05_laplace"
+  },
+  "thomas": {
+   "real": "ch_v05_thomas_real"
+  },
+  "pat": {
+   "real": "ch_v05_pat_real",
+   "mind": "ch_v05_pat_mind"
+  },
+  "mia": {
+   "real": "ch_v05_mia_real",
+   "mind": "ch_v05_mia_mind"
+  },
+  "eileen": {
+   "real": "ch_v05_eileen_real",
+   "mind": "ch_v05_eileen_mind"
+  },
+  "noah": {
+   "real": "ch_v05_noah_real",
+   "mind": "ch_v05_noah_mind"
+  },
+  "narrator": {
+   "real": "ch_v05_narrator_real",
+   "mind": "ch_v05_narrator_mind"
+  },
+  "outreach": {
+   "real": "ch_v05_outreach_real",
+   "mind": "ch_v05_outreach_mind"
+  },
+  "resident": {
+   "real": "ch_v05_resident_b_real",
+   "mind": "ch_v05_resident_b_mind"
+  },
+  "deacon_a": {
+   "real": "ch_v05_deacon_real",
+   "mind": "ch_v05_deacon_mind"
+  },
+  "deacon_b": {
+   "real": "ch_v05_deacon_real",
+   "mind": "ch_v05_deacon_mind"
+  },
+  "enforcer_terminal": {
+   "real": "ch_v05_enforcer_terminal",
+   "mind": "ch_v05_enforcer_terminal"
+  },
+  "laplace_fragment": {
+   "real": "ch_v05_laplace_fragment",
+   "mind": "ch_v05_laplace_fragment"
+  },
+  "laplace_sit": {
+   "real": "ch_v05_laplace_sit",
+   "mind": "ch_v05_laplace_sit"
+  },
+  "laplace_stand": {
+   "real": "ch_v05_laplace_stand",
+   "mind": "ch_v05_laplace_stand"
+  },
+  "resident_a": {
+   "real": "ch_v05_resident_a_real"
+  },
+  "resident_c": {
+   "real": "ch_v05_crowd_c_real",
+   "mind": "ch_v05_resident_c_mind"
+  },
+  "unconscious": {
+   "real": "ch_v05_unconscious_real"
+  },
+  "crowd_a": {
+   "real": "ch_v05_crowd_c_real",
+   "mind": "ch_v05_crowd_a_mind"
+  },
+  "crowd_b": {
+   "real": "ch_v05_crowd_b_real",
+   "mind": "ch_v05_crowd_b_mind"
+  },
+  "crowd_c": {
+   "real": "ch_v05_crowd_c_real",
+   "mind": "ch_v05_crowd_c_mind"
+  },
+  "samuel": {
+   "real": "ch_v06_samuel",
+   "mind": "ch_v06_samuel"
+  },
+  "laplace_student": {
+   "real": "ch_v06_laplace_student",
+   "mind": "ch_v06_laplace_student"
+  },
+  "laplace_researcher": {
+   "real": "ch_v06_laplace_researcher",
+   "mind": "ch_v06_laplace_researcher"
+  },
+  "asta_past": {
+   "real": "ch_v06_asta_past",
+   "mind": "ch_v06_asta_past"
+  },
+  "samuel_phantom": {
+   "real": "ch_v06_samuel_phantom",
+   "mind": "ch_v06_samuel_phantom"
+  },
+  "laplace_dais": {
+   "real": "ch_v05_laplace_dais",
+   "mind": "ch_v05_laplace_dais"
+  },
+  "laplace_witch_despair": {
+   "real": "ch_v05_laplace_witch_despair",
+   "mind": "ch_v05_laplace_witch_despair"
+  },
+  "laplace_sit_despair": {
+   "real": "ch_v05_laplace_sit_despair",
+   "mind": "ch_v05_laplace_sit_despair"
+  }
+ },
+ "pt_face": [
+  162,
+  50,
+  200,
+  200
+ ],
+ "pt_height": 336,
+ "pt": {
+  "维恩": {
+   "base": "pt_wren_real",
+   "base_mind": "pt_wren_mind",
+   "mood": "neutral",
+   "face": [
+    162,
+    70,
+    200,
+    200
+   ]
+  },
+  "会长": {
+   "base": "pt_asta_real",
+   "mood": "neutral",
+   "face": [
+    162,
+    50,
+    200,
+    200
+   ]
+  },
+  "拉普拉斯": {
+   "base": "pt_laplace",
+   "mood": "neutral",
+   "face": [
+    175,
+    145,
+    200,
+    200
+   ]
+  },
+  "执法者": {
+   "base": "pt_enforcer",
+   "mood": "neutral",
+   "face": [
+    162,
+    50,
+    200,
+    200
+   ]
+  },
+  "托马斯": {
+   "base": "pt_thomas",
+   "mood": "neutral"
+  },
+  "帕特": {
+   "base": "pt_pat",
+   "mood": "neutral"
+  },
+  "叙事者": {
+   "base": "pt_narrator",
+   "mood": "neutral"
+  },
+  "艾琳": {
+   "base": "pt_eileen",
+   "mood": "neutral"
+  },
+  "米娅": {
+   "base": "pt_mia",
+   "mood": "neutral"
+  },
+  "诺亚": {
+   "base": "pt_noah",
+   "mood": "neutral"
+  },
+  "外联组学生": {
+   "base": "pt_outreach",
+   "mood": "neutral"
+  },
+  "记忆碎片": {
+   "base": "pt_laplace",
+   "mood": "crying"
+  },
+  "碎片一（塞缪尔）": {
+   "base": "pt_samuel",
+   "mood": "neutral"
+  },
+  "碎片一（少女拉普拉斯）": {
+   "base": "pt_laplace_student",
+   "mood": "neutral"
+  },
+  "碎片二（拉普拉斯）": {
+   "base": "pt_laplace_researcher",
+   "mood": "neutral"
+  },
+  "碎片三（拉普拉斯）": {
+   "base": "pt_laplace_researcher",
+   "mood": "neutral"
+  },
+  "碎片三（阿斯塔）": {
+   "base": "pt_asta_past",
+   "mood": "neutral"
+  }
+ },
+ "voice": {
+  "维恩": [
+   "vb_wren"
+  ],
+  "会长": [
+   "vb_asta"
+  ],
+  "拉普拉斯": [
+   "vb_laplace"
+  ],
+  "米娅": [
+   "vb_mia"
+  ],
+  "艾琳": [
+   "vb_eileen"
+  ],
+  "诺亚": [
+   "vb_noah"
+  ],
+  "帕特": [
+   "vb_pat",
+   "vb_pat_2",
+   "vb_pat_3",
+   "vb_pat_4"
+  ],
+  "托马斯": [
+   "vb_thomas",
+   "vb_thomas_2",
+   "vb_thomas_3",
+   "vb_thomas_4"
+  ],
+  "阿斯塔": [
+   "vb_asta"
+  ],
+  "记忆碎片": [
+   "vb_laplace"
+  ],
+  "塞缪尔": [
+   "vb_thomas",
+   "vb_thomas_2",
+   "vb_thomas_3",
+   "vb_thomas_4"
+  ]
+ },
+ "it": {
+  "item_01": "it_absence_list_icon",
+  "item_02": "it_flyer_icon",
+  "item_03": "it_earpiece_icon",
+  "item_04": "it_notebook_icon",
+  "item_05": "it_spell_icon",
+  "item_06": "it_ritual_plan_icon",
+  "item_07": "it_detention_list_icon",
+  "item_08": "it_archmage_letter_icon",
+  "item_09": "it_glove_icon",
+  "item_10": "it_star_chart_icon"
+ },
+ "it_locked": {},
+ "bgm": {
+  "campus": {
+   "real": "bgm/bgm_campus.ogg"
+  },
+  "town": {
+   "real": "bgm/bgm_town_real.ogg",
+   "mind": "bgm/bgm_town_mind.ogg"
+  },
+  "study": {
+   "real": "bgm/bgm_study_real.ogg",
+   "mind": "bgm/bgm_study_mind.ogg"
+  },
+  "sneak": {
+   "real": "bgm/bgm_sneak_real.ogg",
+   "mind": "bgm/bgm_sneak_mind.ogg"
+  },
+  "church": {
+   "real": "bgm/bgm_church_real.ogg",
+   "mind": "bgm/bgm_church_mind.ogg"
+  },
+  "title": {
+   "real": "bgm/bgm_title.ogg"
+  },
+  "memory": {
+   "real": "bgm/bgm_memory.ogg"
+  },
+  "judgment": {
+   "real": "bgm/bgm_judgment.ogg"
+  },
+  "ending": {
+   "real": "bgm/bgm_ending.ogg",
+   "loop": false
+  },
+  "judgment_intro": {
+   "real": "bgm/bgm_judgment_intro.ogg",
+   "loop": false
+  },
+  "judgment_a": {
+   "real": "bgm/bgm_judgment_a.ogg"
+  },
+  "judgment_break": {
+   "real": "bgm/bgm_judgment_break.ogg"
+  },
+  "judgment_b": {
+   "real": "bgm/bgm_judgment_b.ogg"
+  },
+  "judgment_entrance": {
+   "real": "bgm/bgm_judgment_entrance.ogg"
+  },
+  "judgment_end": {
+   "real": "bgm/bgm_judgment_end.ogg",
+   "loop": false
+  }
+ },
+ "voice_default": [
+  "type"
+ ],
+ "moods": {
+  "平常": "neutral",
+  "认真": "serious",
+  "严肃": "serious",
+  "吃惊": "surprised",
+  "吐槽": "wry",
+  "冷笑": "sneer",
+  "愤怒": "angry",
+  "高傲": "neutral",
+  "崩溃": "glare",
+  "动摇": "shaken",
+  "担心": "worried",
+  "平静": "calm",
+  "无奈吐槽": "wry"
+ }
+}

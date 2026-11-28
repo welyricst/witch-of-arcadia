@@ -1,0 +1,128 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/plaza.gd" id="1_level"]
+[ext_resource type="Script" path="res://scripts/entity.gd" id="2_entity"]
+
+[node name="Plaza" type="Node2D"]
+script = ExtResource("1_level")
+width = 1536
+bg_real = "lobby"
+bg_mind = "plaza"
+exit_left = "corner:right"
+bgm = "town"
+
+[node name="Spawns" type="Node2D" parent="."]
+
+[node name="left" type="Marker2D" parent="Spawns"]
+position = Vector2(150, 372)
+
+[node name="door" type="Marker2D" parent="Spawns"]
+position = Vector2(1440, 372)
+
+[node name="Noah" type="Node2D" parent="."]
+position = Vector2(1150, 372)
+script = ExtResource("2_entity")
+id = "noah"
+art = "noah"
+label = "person_noah.name"
+prompt = "ui.look"
+talk_real = false
+
+[node name="Bust" type="Node2D" parent="."]
+position = Vector2(675, 372)
+script = ExtResource("2_entity")
+id = "bust"
+kind = "ob"
+in_real = false
+marker_height = 215.0
+reach = 56.0
+
+[node name="Pat" type="Node2D" parent="."]
+position = Vector2(890, 372)
+script = ExtResource("2_entity")
+id = "pat"
+art = "pat"
+label = "person_pat.name"
+prompt = "ui.talk"
+
+[node name="Listener1" type="Node2D" parent="."]
+position = Vector2(170, 372)
+script = ExtResource("2_entity")
+id = "listener_1"
+art = "crowd_b"
+shade = Color(0.82, 0.82, 0.82, 1)
+talk_real = false
+talk_mind = false
+face_left = false
+
+[node name="Listener2" type="Node2D" parent="."]
+position = Vector2(208, 372)
+script = ExtResource("2_entity")
+id = "listener_2"
+art = "crowd_c"
+talk_real = false
+talk_mind = false
+face_left = false
+
+[node name="Listener3" type="Node2D" parent="."]
+position = Vector2(372, 372)
+script = ExtResource("2_entity")
+id = "listener_3"
+art = "crowd_a"
+talk_real = false
+talk_mind = false
+face_left = true
+
+[node name="Listener4" type="Node2D" parent="."]
+position = Vector2(408, 372)
+script = ExtResource("2_entity")
+id = "listener_4"
+art = "crowd_c"
+shade = Color(0.82, 0.82, 0.82, 1)
+talk_real = false
+talk_mind = false
+face_left = true
+
+[node name="Listener5" type="Node2D" parent="."]
+position = Vector2(444, 372)
+script = ExtResource("2_entity")
+id = "listener_5"
+art = "crowd_b"
+talk_real = false
+talk_mind = false
+face_left = true
+
+[node name="Narrator" type="Node2D" parent="."]
+position = Vector2(290, 372)
+script = ExtResource("2_entity")
+id = "narrator"
+art = "narrator"
+in_real = false
+label = "person_narrator.name"
+prompt = "ui.talk"
+talk_real = false
+face_left = true
+hide_below = 88.0
+sink = -28.0
+reach = 76.0
+
+[node name="NarratorReal" type="Node2D" parent="."]
+position = Vector2(290, 372)
+script = ExtResource("2_entity")
+id = "narrator_real"
+art = "narrator"
+in_mind = false
+talk_real = false
+talk_mind = false
+face_left = true
+
+[node name="DoorBack" type="Node2D" parent="."]
+position = Vector2(1460, 372)
+script = ExtResource("2_entity")
+id = "door_back"
+kind = "ob"
+in_mind = false
+prompt = "ui.go_to"
+prompt_arg = "place.backdoor"
+marker_height = 200.0
+reach = 44.0

@@ -1,0 +1,1243 @@
+[
+ {
+  "file": "bg/bg_council_door_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "BG01",
+  "job": "1_010_bg01_council_door",
+  "note": "",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_campus_back.png",
+  "w": 1536,
+  "h": 432,
+  "code": "BG02",
+  "job": "1_020_bg02_campus",
+  "note": "公告栏 OB01 另外单独画一张，背景里的这个只是位置参考",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_reception_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "BG03",
+  "job": "1_030_bg03_reception",
+  "note": "第五段接待员不在：同一张背景",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_backdoor_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "BG04",
+  "job": "1_040_bg04_backdoor",
+  "note": "",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_ritual_real_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "BG05",
+  "job": "1_050_bg05_ritual_real",
+  "note": "",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_ritual_mind_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "BG05",
+  "job": "1_060_bg05_ritual_mind",
+  "note": "墙上的门 OB04 单独画",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_corridor_real_back.png",
+  "w": 2304,
+  "h": 432,
+  "code": "BG06",
+  "job": "1_070_bg06_corridor_dark",
+  "note": "去地下室的楼梯口在第二段；地下室楼梯口的牌子 OB05 另外单独画",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_corridor_real_lit_back.png",
+  "w": 2304,
+  "h": 432,
+  "code": "BG06",
+  "job": "1_080_bg06_corridor_lit",
+  "note": "开灯以后",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_street_mind_back.png",
+  "w": 2304,
+  "h": 432,
+  "code": "BG06",
+  "job": "1_090_bg06_street_overcast",
+  "note": "阴天版，对应没开灯",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_street_mind_sunny_back.png",
+  "w": 2304,
+  "h": 432,
+  "code": "BG06",
+  "job": "1_100_bg06_street_sunny",
+  "note": "晴天版，对应开灯以后",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_lobby_real_back.png",
+  "w": 1536,
+  "h": 432,
+  "code": "BG07",
+  "job": "1_110_bg07_lobby",
+  "note": "",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_plaza_mind_back.png",
+  "w": 1536,
+  "h": 432,
+  "code": "BG07",
+  "job": "1_120_bg07_plaza",
+  "note": "新人蹲在广场角落",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_power_room_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "BG08",
+  "job": "1_130_bg08_power",
+  "note": "电闸 OB06 单独画",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_storeroom_real_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "BG09",
+  "job": "1_140_bg09_storeroom",
+  "note": "",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_study_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "BG09",
+  "job": "1_150_bg09_study",
+  "note": "魔女幻影坐在中间的书堆上，人物单独画",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_basement_corridor_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "BG10",
+  "job": "1_160_bg10_basement_corridor",
+  "note": "",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_corridor2_real_back.png",
+  "w": 1536,
+  "h": 432,
+  "code": "BG11",
+  "job": "1_170_bg11_corridor2",
+  "note": "铁栅门 OB12、警报按钮 OB13 单独画",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_corridor2_mind_back.png",
+  "w": 1536,
+  "h": 432,
+  "code": "BG11",
+  "job": "1_180_bg11_admin",
+  "note": "",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_teacher_office_real_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "BG12",
+  "job": "1_190_bg12_teacher_office",
+  "note": "计划书、文件柜、木箱 OB14 单独画",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_cadre_office_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "BG12",
+  "job": "1_200_bg12_cadre_office",
+  "note": "",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_library_ext_real_back.png",
+  "w": 1536,
+  "h": 432,
+  "code": "BG14",
+  "job": "1_220_bg14_library_ext",
+  "note": "",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_library_ext_mind_back.png",
+  "w": 1536,
+  "h": 432,
+  "code": "BG14",
+  "job": "1_230_bg14_library_ext_mind",
+  "note": "程序在两版之间按距离逐渐过渡",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_hall_mind_back.png",
+  "w": 1536,
+  "h": 864,
+  "code": "BG15",
+  "job": "1_235_bg15_church",
+  "note": "法庭；镜头拉远，人物显示为平时的一半大",
+  "ground_y": 808
+ },
+ {
+  "file": "bg/bg_hall_real_back.png",
+  "w": 1536,
+  "h": 864,
+  "code": "BG15",
+  "job": "1_236_bg15_hall_real",
+  "note": "和教堂版严格对齐，法庭按进度条在两版之间过渡",
+  "ground_y": 808
+ },
+ {
+  "file": "bg/bg_hall_mind_broken_back.png",
+  "w": 1536,
+  "h": 864,
+  "code": "BG15",
+  "job": "1_237_bg15_church_broken",
+  "note": "会长破窗以后",
+  "ground_y": 808
+ },
+ {
+  "file": "bg/bg_broadcast_real_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "BG16",
+  "job": "1_240_bg16_broadcast",
+  "note": "广播设备 OB16 单独画",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_broadcast_mind_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "BG16",
+  "job": "1_250_bg16_broadcast_mind",
+  "note": "",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_inner_1_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "BG17",
+  "job": "1_260_bg17_inner1",
+  "note": "第一幕；剪影画进背景里",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_inner_2_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "BG17",
+  "job": "1_270_bg17_inner2",
+  "note": "第二幕",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_inner_3_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "BG17",
+  "job": "1_280_bg17_inner3",
+  "note": "第三幕",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_inner_4_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "BG17",
+  "job": "1_290_bg17_inner4",
+  "note": "第四幕",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_inner_deep_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "BG18",
+  "job": "1_300_bg18_inner_deep",
+  "note": "会长讲述、两人和解的地方",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_path_back.png",
+  "w": 1536,
+  "h": 432,
+  "code": "T01",
+  "job": "2_010_path_dusk",
+  "note": "【补】校园一角 ↔ 老校舍正门外；第一、五段来回走",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_path_night_back.png",
+  "w": 1536,
+  "h": 432,
+  "code": "T01",
+  "job": "2_020_path_night",
+  "note": "【补】第六段夜里去旧图书馆",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_oldhouse_front_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "T02",
+  "job": "2_030_oldhouse_front",
+  "note": "【补】小路 ↔ 接待处，左边的窄路通往后门",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_stairs_real_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "T03",
+  "job": "2_040_stairs",
+  "note": "【补】一层门厅 ↔ 二层走廊",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_stairs_mind_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "T03",
+  "job": "2_050_stairs_mind",
+  "note": "",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_corner_real_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "T04",
+  "job": "2_060_corner",
+  "note": "【补】一层走廊 ↔ 门厅",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_corner_mind_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "T04",
+  "job": "2_070_corner_mind",
+  "note": "",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_library_side_real_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "T05",
+  "job": "2_080_library_side",
+  "note": "【补】大厅 ↔ 广播室",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/bg_library_side_mind_back.png",
+  "w": 768,
+  "h": 432,
+  "code": "T05",
+  "job": "2_090_library_side_mind",
+  "note": "",
+  "ground_y": 376
+ },
+ {
+  "file": "bg/title_bg.png",
+  "w": 768,
+  "h": 432,
+  "code": "FX10",
+  "job": "title_split",
+  "note": "左半现实、右半黄金乡"
+ },
+ {
+  "file": "ch/ch_hero_real_idle.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH01",
+  "job": "3_010_hero_real_idle",
+  "note": "主角",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_hero_real_walk.png",
+  "w": 1024,
+  "h": 128,
+  "code": "CH01",
+  "job": "3_020_hero_real_walk",
+  "note": "主角",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_hero_mind_idle.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH01",
+  "job": "3_030_hero_mind_idle",
+  "note": "主角",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_hero_mind_walk.png",
+  "w": 1024,
+  "h": 128,
+  "code": "CH01",
+  "job": "3_040_hero_mind_walk",
+  "note": "主角",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_president_real_idle.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH02",
+  "job": "3_050_president_real_idle",
+  "note": "学生会长",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_president_real_walk.png",
+  "w": 1024,
+  "h": 128,
+  "code": "CH02",
+  "job": "3_060_president_real_walk",
+  "note": "学生会长",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_president_judge_idle.png",
+  "w": 512,
+  "h": 160,
+  "code": "CH03",
+  "job": "3_070_president_judge_idle",
+  "note": "",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 160,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_president_judge_land.png",
+  "w": 256,
+  "h": 160,
+  "code": "CH03",
+  "job": "3_080_president_judge_land",
+  "note": "",
+  "frames": 2,
+  "frame_w": 128,
+  "frame_h": 160,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_president_judge_walk.png",
+  "w": 1024,
+  "h": 160,
+  "code": "CH03",
+  "job": "3_090_president_judge_walk",
+  "note": "",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 160,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_witch_idle.png",
+  "w": 512,
+  "h": 160,
+  "code": "CH04",
+  "job": "3_100_witch_idle",
+  "note": "",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 160,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_witch_rage.png",
+  "w": 512,
+  "h": 160,
+  "code": "CH04",
+  "job": "3_110_witch_rage",
+  "note": "",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 160,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_storyteller_real_idle.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH12",
+  "job": "3_220_storyteller_real_idle",
+  "note": "",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_storyteller_mind_idle.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH12",
+  "job": "3_230_storyteller_mind_idle",
+  "note": "",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_outreach_real_idle.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH17",
+  "job": "3_320_outreach_real_idle",
+  "note": "",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_outreach_mind_tremble.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH17",
+  "job": "3_330_outreach_mind_tremble",
+  "note": "",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_member_a_real_sleepwalk.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH20",
+  "job": "3_420_member_a_real_sleepwalk",
+  "note": "",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_member_a_mind_idle.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH20",
+  "job": "3_430_member_a_mind_idle",
+  "note": "",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_member_b_real_sleepwalk.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH20",
+  "job": "3_440_member_b_real_sleepwalk",
+  "note": "",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_member_b_mind_idle.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH20",
+  "job": "3_450_member_b_mind_idle",
+  "note": "",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_member_c_real_sleepwalk.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH20",
+  "job": "3_460_member_c_real_sleepwalk",
+  "note": "",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_member_c_mind_idle.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH20",
+  "job": "3_470_member_c_mind_idle",
+  "note": "",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_member_d_real_sleepwalk.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH20",
+  "job": "3_480_member_d_real_sleepwalk",
+  "note": "",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_member_d_mind_idle.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH20",
+  "job": "3_490_member_d_mind_idle",
+  "note": "",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_court_a_mind_idle.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH21",
+  "job": "3_500_court_a_mind_idle",
+  "note": "法庭会众",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_court_a_mind_walk.png",
+  "w": 1024,
+  "h": 128,
+  "code": "CH21",
+  "job": "3_505_court_a_mind_walk",
+  "note": "法庭会众",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_court_a_real_idle.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH21",
+  "job": "3_510_court_a_real_idle",
+  "note": "法庭会众",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_court_a_real_walk.png",
+  "w": 1024,
+  "h": 128,
+  "code": "CH21",
+  "job": "3_515_court_a_real_walk",
+  "note": "法庭会众",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_court_b_mind_idle.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH21",
+  "job": "3_520_court_b_mind_idle",
+  "note": "法庭会众",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_court_b_mind_walk.png",
+  "w": 1024,
+  "h": 128,
+  "code": "CH21",
+  "job": "3_525_court_b_mind_walk",
+  "note": "法庭会众",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_court_b_real_idle.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH21",
+  "job": "3_530_court_b_real_idle",
+  "note": "法庭会众",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_court_b_real_walk.png",
+  "w": 1024,
+  "h": 128,
+  "code": "CH21",
+  "job": "3_535_court_b_real_walk",
+  "note": "法庭会众",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_court_c_mind_idle.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH21",
+  "job": "3_540_court_c_mind_idle",
+  "note": "法庭会众",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_court_c_mind_walk.png",
+  "w": 1024,
+  "h": 128,
+  "code": "CH21",
+  "job": "3_545_court_c_mind_walk",
+  "note": "法庭会众",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_court_c_real_idle.png",
+  "w": 512,
+  "h": 128,
+  "code": "CH21",
+  "job": "3_550_court_c_real_idle",
+  "note": "法庭会众",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "ch/ch_court_c_real_walk.png",
+  "w": 1024,
+  "h": 128,
+  "code": "CH21",
+  "job": "3_555_court_c_real_walk",
+  "note": "法庭会众",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10
+ },
+ {
+  "file": "pt/pt_hero_neutral.png",
+  "w": 1000,
+  "h": 1400,
+  "code": "PT01",
+  "job": "4_010_pt_hero_neutral",
+  "note": ""
+ },
+ {
+  "file": "pt/pt_hero_serious.png",
+  "w": 1000,
+  "h": 1400,
+  "code": "PT01",
+  "job": "4_020_pt_hero_serious",
+  "note": ""
+ },
+ {
+  "file": "pt/pt_hero_surprised.png",
+  "w": 1000,
+  "h": 1400,
+  "code": "PT01",
+  "job": "4_030_pt_hero_surprised",
+  "note": ""
+ },
+ {
+  "file": "pt/pt_president_real_neutral.png",
+  "w": 1000,
+  "h": 1400,
+  "code": "PT02",
+  "job": "4_040_pt_president_real_neutral",
+  "note": ""
+ },
+ {
+  "file": "pt/pt_president_real_smirk.png",
+  "w": 1000,
+  "h": 1400,
+  "code": "PT02",
+  "job": "4_050_pt_president_real_smirk",
+  "note": ""
+ },
+ {
+  "file": "pt/pt_president_real_stern.png",
+  "w": 1000,
+  "h": 1400,
+  "code": "PT02",
+  "job": "4_060_pt_president_real_stern",
+  "note": ""
+ },
+ {
+  "file": "pt/pt_president_judge_cold.png",
+  "w": 1000,
+  "h": 1400,
+  "code": "PT03",
+  "job": "4_070_pt_president_judge_cold",
+  "note": ""
+ },
+ {
+  "file": "pt/pt_president_judge_angry.png",
+  "w": 1000,
+  "h": 1400,
+  "code": "PT03",
+  "job": "4_080_pt_president_judge_angry",
+  "note": ""
+ },
+ {
+  "file": "pt/pt_witch_proud.png",
+  "w": 1000,
+  "h": 1400,
+  "code": "PT04",
+  "job": "4_090_pt_witch_proud",
+  "note": "法庭上表情变化最多"
+ },
+ {
+  "file": "pt/pt_witch_angry.png",
+  "w": 1000,
+  "h": 1400,
+  "code": "PT04",
+  "job": "4_100_pt_witch_angry",
+  "note": "法庭上表情变化最多"
+ },
+ {
+  "file": "pt/pt_witch_shaken.png",
+  "w": 1000,
+  "h": 1400,
+  "code": "PT04",
+  "job": "4_110_pt_witch_shaken",
+  "note": "法庭上表情变化最多"
+ },
+ {
+  "file": "pt/pt_witch_broken.png",
+  "w": 1000,
+  "h": 1400,
+  "code": "PT04",
+  "job": "4_120_pt_witch_broken",
+  "note": "法庭上表情变化最多"
+ },
+ {
+  "file": "pt/pt_witch_phantom_neutral.png",
+  "w": 1000,
+  "h": 1400,
+  "code": "PT05",
+  "job": "4_130_pt_witch_phantom_neutral",
+  "note": "失真效果由程序加"
+ },
+ {
+  "file": "pt/pt_storyteller_neutral.png",
+  "w": 1000,
+  "h": 1400,
+  "code": "PT07",
+  "job": "4_210_pt_storyteller_neutral",
+  "note": "优先级 P2"
+ },
+ {
+  "file": "pt/pt_outreach_neutral.png",
+  "w": 1000,
+  "h": 1400,
+  "code": "PT07",
+  "job": "4_260_pt_outreach_neutral",
+  "note": "优先级 P2"
+ },
+ {
+  "file": "ob/ob_bulletin.png",
+  "w": 101,
+  "h": 100,
+  "code": "OB01",
+  "job": "5_010_bulletin",
+  "note": "BG02"
+ },
+ {
+  "file": "ob/ob_register.png",
+  "w": 57,
+  "h": 20,
+  "code": "OB02",
+  "job": "5_020_register",
+  "note": "BG03"
+ },
+ {
+  "file": "ob/ob_manual.png",
+  "w": 29,
+  "h": 16,
+  "code": "OB03",
+  "job": "5_030_manual",
+  "note": "BG05"
+ },
+ {
+  "file": "ob/ob_wall_door.png",
+  "w": 71,
+  "h": 120,
+  "code": "OB04",
+  "job": "5_040_wall_door",
+  "note": "BG05；程序做淡入"
+ },
+ {
+  "file": "ob/ob_stair_sign_mind.png",
+  "w": 85,
+  "h": 110,
+  "code": "OB05",
+  "job": "5_060_stair_barrier",
+  "note": "BG06"
+ },
+ {
+  "file": "ob/ob_switch_off.png",
+  "w": 79,
+  "h": 90,
+  "code": "OB06",
+  "job": "5_070_switch_off",
+  "note": "BG08"
+ },
+ {
+  "file": "ob/ob_switch_on.png",
+  "w": 78,
+  "h": 90,
+  "code": "OB06",
+  "job": "5_080_switch_on",
+  "note": "BG08"
+ },
+ {
+  "file": "ob/ob_statue.png",
+  "w": 106,
+  "h": 170,
+  "code": "OB09",
+  "job": "5_110_statue",
+  "note": "BG07；也可以直接用背景里画的"
+ },
+ {
+  "file": "ob/ob_table_real.png",
+  "w": 35,
+  "h": 50,
+  "code": "OB10",
+  "job": "5_120_empty_chair",
+  "note": "BG06"
+ },
+ {
+  "file": "ob/ob_table_mind.png",
+  "w": 99,
+  "h": 56,
+  "code": "OB10",
+  "job": "5_130_dinner_table",
+  "note": "BG06"
+ },
+ {
+  "file": "ob/ob_book_gap.png",
+  "w": 64,
+  "h": 50,
+  "code": "OB11",
+  "job": "5_140_book_gap",
+  "note": "BG09；手稿从这里拿"
+ },
+ {
+  "file": "ob/ob_study_desk.png",
+  "w": 76,
+  "h": 60,
+  "code": "OB11",
+  "job": "5_150_study_desk",
+  "note": "BG09；守则从这里拿"
+ },
+ {
+  "file": "ob/ob_gate_real.png",
+  "w": 122,
+  "h": 130,
+  "code": "OB12",
+  "job": "5_170_iron_gate",
+  "note": "BG11"
+ },
+ {
+  "file": "ob/ob_gate_mind.png",
+  "w": 174,
+  "h": 130,
+  "code": "OB12",
+  "job": "5_180_sealed_stair",
+  "note": "BG11"
+ },
+ {
+  "file": "ob/ob_alarm.png",
+  "w": 18,
+  "h": 18,
+  "code": "OB13",
+  "job": "5_190_alarm",
+  "note": "BG11"
+ },
+ {
+  "file": "ob/ob_cadre_desk.png",
+  "w": 95,
+  "h": 64,
+  "code": "OB14",
+  "job": "5_200_cadre_desk",
+  "note": "BG12"
+ },
+ {
+  "file": "ob/ob_cabinet.png",
+  "w": 76,
+  "h": 100,
+  "code": "OB14",
+  "job": "5_210_cabinet",
+  "note": "BG12"
+ },
+ {
+  "file": "ob/ob_crate.png",
+  "w": 52,
+  "h": 44,
+  "code": "OB14",
+  "job": "5_220_crate",
+  "note": "BG12"
+ },
+ {
+  "file": "ob/ob_library_door_real.png",
+  "w": 130,
+  "h": 150,
+  "code": "OB15",
+  "job": "5_230_library_door",
+  "note": "BG14"
+ },
+ {
+  "file": "ob/ob_library_door_mind.png",
+  "w": 107,
+  "h": 150,
+  "code": "OB15",
+  "job": "5_240_library_door_mind",
+  "note": "BG14"
+ },
+ {
+  "file": "ob/ob_broadcast_real.png",
+  "w": 128,
+  "h": 60,
+  "code": "OB16",
+  "job": "5_250_broadcast",
+  "note": "BG16"
+ },
+ {
+  "file": "ob/ob_broadcast_mind.png",
+  "w": 100,
+  "h": 60,
+  "code": "OB16",
+  "job": "5_260_broadcast_mind",
+  "note": "BG16"
+ },
+ {
+  "file": "ob/ob_counter_real.png",
+  "w": 146,
+  "h": 70,
+  "code": "OB17",
+  "job": "5_270_counter",
+  "note": "BG15"
+ },
+ {
+  "file": "ob/ob_counter_mind.png",
+  "w": 116,
+  "h": 70,
+  "code": "OB17",
+  "job": "5_280_judgment_seat",
+  "note": "BG15；魔女站在后面"
+ },
+ {
+  "file": "ob/ob_window.png",
+  "w": 121,
+  "h": 200,
+  "code": "OB18",
+  "job": "5_290_window",
+  "note": "BG15"
+ },
+ {
+  "file": "ob/ob_window_broken.png",
+  "w": 150,
+  "h": 200,
+  "code": "OB18",
+  "job": "5_300_window_broken",
+  "note": "BG15；会长打碎花窗跳进来"
+ },
+ {
+  "file": "it/it_absence_list_icon.png",
+  "w": 64,
+  "h": 64,
+  "code": "IC01",
+  "job": "6_010_absence_list",
+  "note": ""
+ },
+ {
+  "file": "it/it_flyer_icon.png",
+  "w": 64,
+  "h": 64,
+  "code": "IC02",
+  "job": "6_020_flyer",
+  "note": ""
+ },
+ {
+  "file": "it/it_earpiece_icon.png",
+  "w": 64,
+  "h": 64,
+  "code": "IC03",
+  "job": "6_030_earpiece",
+  "note": ""
+ },
+ {
+  "file": "it/it_ritual_plan_icon.png",
+  "w": 64,
+  "h": 64,
+  "code": "IC10",
+  "job": "6_100_ritual_plan",
+  "note": ""
+ },
+ {
+  "file": "it/it_detention_list_icon.png",
+  "w": 64,
+  "h": 64,
+  "code": "IC11",
+  "job": "6_110_detention_list",
+  "note": ""
+ },
+ {
+  "file": "it/it_archmage_letter_icon.png",
+  "w": 64,
+  "h": 64,
+  "code": "IC12",
+  "job": "6_120_archmage_letter",
+  "note": ""
+ },
+ {
+  "file": "it/it_spell_icon.png",
+  "w": 64,
+  "h": 64,
+  "code": "IC13",
+  "job": "6_130_spell",
+  "note": ""
+ },
+ {
+  "file": "it/it_spell_locked_icon.png",
+  "w": 64,
+  "h": 64,
+  "code": "IC13",
+  "job": "6_140_spell_locked",
+  "note": ""
+ },
+ {
+  "file": "fx/fx_shadow_spread.png",
+  "w": 2048,
+  "h": 160,
+  "code": "FX03",
+  "job": "7_010_shadow",
+  "note": "",
+  "frames": 8,
+  "frame_w": 256,
+  "frame_h": 160,
+  "fps": 10
+ },
+ {
+  "file": "fx/fx_crack_1.png",
+  "w": 768,
+  "h": 432,
+  "code": "FX07",
+  "job": "7_100_crack_1",
+  "note": "第一句咒语"
+ },
+ {
+  "file": "fx/fx_crack_2.png",
+  "w": 768,
+  "h": 432,
+  "code": "FX07",
+  "job": "7_110_crack_2",
+  "note": "第二句咒语"
+ },
+ {
+  "file": "fx/fx_crack_3.png",
+  "w": 768,
+  "h": 432,
+  "code": "FX07",
+  "job": "7_120_crack_3",
+  "note": "第三句咒语"
+ },
+ {
+  "file": "fx/fx_crack_4.png",
+  "w": 768,
+  "h": 432,
+  "code": "FX07",
+  "job": "7_130_crack_4",
+  "note": "第四句咒语"
+ },
+ {
+  "file": "fx/cover_itch.png",
+  "w": 630,
+  "h": 500,
+  "code": "FX11",
+  "job": "7_150_cover",
+  "note": ""
+ }
+]

@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/corner.gd" id="1_level"]
+[ext_resource type="Script" path="res://scripts/entity.gd" id="2_entity"]
+
+[node name="Corner" type="Node2D"]
+script = ExtResource("1_level")
+bg_real = "corner_real"
+bg_mind = "corner_mind"
+exit_left = "street:arch"
+exit_right = "plaza:left"
+bgm = "town"
+
+[node name="Spawns" type="Node2D" parent="."]
+
+[node name="left" type="Marker2D" parent="Spawns"]
+position = Vector2(60, 372)
+
+[node name="right" type="Marker2D" parent="Spawns"]
+position = Vector2(708, 372)
+
+[node name="Outreach" type="Node2D" parent="."]
+position = Vector2(610, 372)
+script = ExtResource("2_entity")
+id = "outreach"
+art = "outreach"
+prompt = "ui.talk"
+talk_real = false
+face_left = true

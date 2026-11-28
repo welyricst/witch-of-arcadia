@@ -1,0 +1,457 @@
+{
+ "ch_hero_real_idle": {
+  "file": "ch/ch_hero_real_idle.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_hero_real_walk": {
+  "file": "ch/ch_hero_real_walk.png",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_hero_mind_idle": {
+  "file": "ch/ch_hero_mind_idle.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_hero_mind_walk": {
+  "file": "ch/ch_hero_mind_walk.png",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_president_real_idle": {
+  "file": "ch/ch_president_real_idle.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_president_real_walk": {
+  "file": "ch/ch_president_real_walk.png",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_president_judge_idle": {
+  "file": "ch/ch_president_judge_idle.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 160,
+  "fps": 10,
+  "origin": [
+   64,
+   156
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_president_judge_land": {
+  "file": "ch/ch_president_judge_land.png",
+  "frames": 2,
+  "frame_w": 128,
+  "frame_h": 160,
+  "fps": 10,
+  "origin": [
+   64,
+   156
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_president_judge_walk": {
+  "file": "ch/ch_president_judge_walk.png",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 160,
+  "fps": 10,
+  "origin": [
+   64,
+   156
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_witch_idle": {
+  "file": "ch/ch_witch_idle.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 160,
+  "fps": 10,
+  "origin": [
+   64,
+   156
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_witch_rage": {
+  "file": "ch/ch_witch_rage.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 160,
+  "fps": 10,
+  "origin": [
+   64,
+   156
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_storyteller_real_idle": {
+  "file": "ch/ch_storyteller_real_idle.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_storyteller_mind_idle": {
+  "file": "ch/ch_storyteller_mind_idle.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_outreach_real_idle": {
+  "file": "ch/ch_outreach_real_idle.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_outreach_mind_tremble": {
+  "file": "ch/ch_outreach_mind_tremble.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_member_a_real_sleepwalk": {
+  "file": "ch/ch_member_a_real_sleepwalk.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_member_a_mind_idle": {
+  "file": "ch/ch_member_a_mind_idle.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_member_b_real_sleepwalk": {
+  "file": "ch/ch_member_b_real_sleepwalk.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_member_b_mind_idle": {
+  "file": "ch/ch_member_b_mind_idle.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_member_c_real_sleepwalk": {
+  "file": "ch/ch_member_c_real_sleepwalk.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_member_c_mind_idle": {
+  "file": "ch/ch_member_c_mind_idle.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_member_d_real_sleepwalk": {
+  "file": "ch/ch_member_d_real_sleepwalk.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_member_d_mind_idle": {
+  "file": "ch/ch_member_d_mind_idle.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_court_a_mind_idle": {
+  "file": "ch/ch_court_a_mind_idle.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_court_a_mind_walk": {
+  "file": "ch/ch_court_a_mind_walk.png",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_court_a_real_idle": {
+  "file": "ch/ch_court_a_real_idle.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_court_a_real_walk": {
+  "file": "ch/ch_court_a_real_walk.png",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_court_b_mind_idle": {
+  "file": "ch/ch_court_b_mind_idle.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_court_b_mind_walk": {
+  "file": "ch/ch_court_b_mind_walk.png",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_court_b_real_idle": {
+  "file": "ch/ch_court_b_real_idle.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_court_b_real_walk": {
+  "file": "ch/ch_court_b_real_walk.png",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_court_c_mind_idle": {
+  "file": "ch/ch_court_c_mind_idle.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_court_c_mind_walk": {
+  "file": "ch/ch_court_c_mind_walk.png",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_court_c_real_idle": {
+  "file": "ch/ch_court_c_real_idle.png",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ },
+ "ch_court_c_real_walk": {
+  "file": "ch/ch_court_c_real_walk.png",
+  "frames": 8,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 10,
+  "origin": [
+   64,
+   124
+  ],
+  "loop": true,
+  "faces": "right"
+ }
+}

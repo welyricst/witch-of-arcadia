@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 welyricst
+Copyright (c) 2026 Witches Never Sleep
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,15 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+The MIT License above covers the source code, the original art and the court
+music made by the team. Third-party assets in this repository keep their own
+licenses and are NOT covered by it (see README.md, "Third-party assets"):
+
+- Music by 乌鸦Producer and 黑曜 (audio/bgm/, except bgm_court_*)
+- Sound effects from Kenney (CC0), Sonniss GDC Game Audio Bundle, Pixabay,
+  Freesound (CC0) and congusbongus (CC-BY 3.0) (audio/sfx/)
+- Fusion Pixel font by TakWolf, SIL Open Font License 1.1 (fonts/, see
+  fonts/OFL.txt and fonts/LICENSE-*.txt)

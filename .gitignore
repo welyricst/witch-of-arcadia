@@ -1,0 +1,8 @@
+# Godot 4
+.godot/
+/android/
+export/
+
+# OS
+.DS_Store
+Thumbs.db

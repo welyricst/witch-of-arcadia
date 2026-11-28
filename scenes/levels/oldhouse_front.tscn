@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/oldhouse_front.gd" id="1_level"]
+[ext_resource type="Script" path="res://scripts/entity.gd" id="2_entity"]
+
+[node name="OldhouseFront" type="Node2D"]
+script = ExtResource("1_level")
+bg_real = "oldhouse_front"
+rain = true
+ambience = Array[String](["rain_window"])
+ambience_db = Array[float]([-6.0])
+exit_left = "path:right"
+bgm = "campus"
+
+[node name="Spawns" type="Node2D" parent="."]
+
+[node name="left" type="Marker2D" parent="Spawns"]
+position = Vector2(60, 372)
+
+[node name="door" type="Marker2D" parent="Spawns"]
+position = Vector2(340, 372)
+
+[node name="Door" type="Node2D" parent="."]
+position = Vector2(340, 372)
+script = ExtResource("2_entity")
+id = "door"
+kind = "ob"
+prompt = "ui.go_to"
+prompt_arg = "place.reception"
+door_to = "reception:door"
+marker_height = 190.0
+reach = 46.0
+
+[node name="Asta" type="Node2D" parent="."]
+position = Vector2(540, 372)
+script = ExtResource("2_entity")
+id = "asta"
+art = "asta"
+label = "person_asta.name"
+in_mind = false
+prompt = "ui.talk"
+face_left = true
+reach = 44.0

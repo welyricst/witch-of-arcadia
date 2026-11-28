@@ -1,0 +1,35 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/power_room.gd" id="1_level"]
+[ext_resource type="Script" path="res://scripts/entity.gd" id="2_entity"]
+
+[node name="PowerRoom" type="Node2D"]
+script = ExtResource("1_level")
+bg_real = "power_off"
+
+[node name="Spawns" type="Node2D" parent="."]
+
+[node name="door" type="Marker2D" parent="Spawns"]
+position = Vector2(110, 372)
+
+[node name="right" type="Marker2D" parent="Spawns"]
+position = Vector2(700, 372)
+
+[node name="Exit" type="Node2D" parent="."]
+position = Vector2(100, 372)
+script = ExtResource("2_entity")
+id = "exit"
+kind = "ob"
+prompt = "ui.go_to"
+prompt_arg = "place.basement"
+door_to = "basement:right"
+marker_height = 180.0
+reach = 44.0
+
+[node name="Switch" type="Node2D" parent="."]
+position = Vector2(384, 372)
+script = ExtResource("2_entity")
+id = "switch"
+kind = "ob"
+marker_height = 220.0
+reach = 56.0

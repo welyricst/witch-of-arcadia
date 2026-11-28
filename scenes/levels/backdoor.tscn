@@ -1,0 +1,38 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/backdoor.gd" id="1_level"]
+[ext_resource type="Script" path="res://scripts/entity.gd" id="2_entity"]
+
+[node name="Backdoor" type="Node2D"]
+script = ExtResource("1_level")
+bg_real = "backdoor"
+rain = true
+ambience = Array[String](["rain_window"])
+ambience_db = Array[float]([-6.0])
+bgm = "town"
+
+[node name="Spawns" type="Node2D" parent="."]
+
+[node name="door" type="Marker2D" parent="Spawns"]
+position = Vector2(310, 372)
+
+[node name="Door" type="Node2D" parent="."]
+position = Vector2(310, 372)
+script = ExtResource("2_entity")
+id = "door"
+kind = "ob"
+prompt = "ui.go_to"
+prompt_arg = "place.plaza"
+door_to = "plaza:door"
+marker_height = 180.0
+reach = 44.0
+
+[node name="Eileen" type="Node2D" parent="."]
+position = Vector2(480, 372)
+script = ExtResource("2_entity")
+id = "eileen"
+art = "eileen"
+label = "person_eileen.name"
+in_mind = false
+prompt = "ui.talk"
+face_left = true

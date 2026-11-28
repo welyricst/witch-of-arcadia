@@ -1,0 +1,86 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/corridor2.gd" id="1_level"]
+[ext_resource type="Script" path="res://scripts/entity.gd" id="2_entity"]
+
+[node name="Corridor2" type="Node2D"]
+script = ExtResource("1_level")
+ground_mind = "carpet"
+width = 1536
+bg_real = "corridor2_real_open"
+bg_mind = "corridor2_mind"
+exit_left = "stairs:up"
+exit_left_x = 205.0
+bgm = "sneak"
+
+[node name="Spawns" type="Node2D" parent="."]
+
+[node name="left" type="Marker2D" parent="Spawns"]
+position = Vector2(232, 372)
+
+[node name="office" type="Marker2D" parent="Spawns"]
+position = Vector2(915, 372)
+
+[node name="OfficeDoor" type="Node2D" parent="."]
+position = Vector2(915, 372)
+script = ExtResource("2_entity")
+id = "office_door"
+kind = "ob"
+prompt = "ui.go_to"
+prompt_arg = "place.office2"
+marker_height = 230.0
+reach = 50.0
+
+[node name="Captive1" type="Node2D" parent="."]
+position = Vector2(1262, 372)
+script = ExtResource("2_entity")
+id = "captive_1"
+art = "unconscious"
+in_mind = false
+talk_real = false
+face_left = false
+
+[node name="Captive2" type="Node2D" parent="."]
+position = Vector2(1298, 372)
+script = ExtResource("2_entity")
+id = "captive_2"
+art = "resident_a"
+in_mind = false
+talk_real = false
+face_left = true
+
+[node name="Captive3" type="Node2D" parent="."]
+position = Vector2(1336, 372)
+script = ExtResource("2_entity")
+id = "captive_3"
+art = "unconscious"
+in_mind = false
+talk_real = false
+face_left = false
+
+[node name="Captive4" type="Node2D" parent="."]
+position = Vector2(1368, 372)
+script = ExtResource("2_entity")
+id = "captive_4"
+art = "resident_c"
+in_mind = false
+talk_real = false
+face_left = true
+
+[node name="Bars" type="Node2D" parent="."]
+position = Vector2(1305, 372)
+script = ExtResource("2_entity")
+id = "bars"
+kind = "ob"
+art = "gate_real"
+in_mind = false
+talk_real = false
+
+[node name="Gate" type="Node2D" parent="."]
+position = Vector2(1305, 372)
+script = ExtResource("2_entity")
+id = "gate"
+kind = "ob"
+talk_mind = false
+marker_height = 230.0
+reach = 70.0

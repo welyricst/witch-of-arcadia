@@ -1,0 +1,52 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/lab.gd" id="1_level"]
+[ext_resource type="Script" path="res://scripts/entity.gd" id="2_entity"]
+
+[node name="Lab" type="Node2D"]
+script = ExtResource("1_level")
+bg_real = "storeroom"
+bg_mind = "lab"
+
+[node name="Spawns" type="Node2D" parent="."]
+
+[node name="door" type="Marker2D" parent="Spawns"]
+position = Vector2(110, 372)
+
+[node name="Exit" type="Node2D" parent="."]
+position = Vector2(98, 372)
+script = ExtResource("2_entity")
+id = "exit"
+kind = "ob"
+prompt = "ui.go_to"
+prompt_arg = "place.basement"
+marker_height = 190.0
+reach = 44.0
+
+[node name="Gap" type="Node2D" parent="."]
+position = Vector2(288, 372)
+script = ExtResource("2_entity")
+id = "gap"
+kind = "ob"
+in_real = false
+marker_height = 160.0
+no_marker = true
+reach = 110.0
+
+[node name="Bench" type="Node2D" parent="."]
+position = Vector2(558, 372)
+script = ExtResource("2_entity")
+id = "bench"
+kind = "ob"
+in_real = false
+marker_height = 130.0
+reach = 70.0
+
+[node name="Fragment" type="Node2D" parent="."]
+position = Vector2(670, 372)
+script = ExtResource("2_entity")
+id = "fragment"
+art = "laplace_fragment"
+in_real = false
+talk_mind = false
+face_left = true

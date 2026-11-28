@@ -1,0 +1,4078 @@
+{
+ "lines": {
+  "s1_01": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "一",
+   "scene": "学生会办公室门外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "auto",
+    "arg": "开场"
+   },
+   "trigger_raw": "自动（开场）"
+  },
+  "s1_02": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "一",
+   "scene": "学生会办公室门外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s1_03": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "一",
+   "scene": "学生会办公室门外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s1_04": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "一",
+   "scene": "学生会办公室门外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s1_05": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "一",
+   "scene": "学生会办公室门外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s1_06": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "一",
+   "scene": "老校舍后门（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "auto",
+    "arg": ""
+   },
+   "trigger_raw": "自动"
+  },
+  "s1_07": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "seg": "一",
+   "scene": "老校舍后门（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "talk",
+    "arg": "会长"
+   },
+   "trigger_raw": "对话：会长"
+  },
+  "s1_08": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "一",
+   "scene": "老校舍后门（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s1_09": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "seg": "一",
+   "scene": "老校舍后门（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s1_10": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "seg": "一",
+   "scene": "老校舍后门（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s1_11": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "一",
+   "scene": "老校舍后门（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s1_12": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "seg": "一",
+   "scene": "老校舍后门（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s1_13": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "一",
+   "scene": "老校舍接待处（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "auto",
+    "arg": ""
+   },
+   "trigger_raw": "自动"
+  },
+  "s1_14": {
+   "who": "托马斯",
+   "name": "name.3",
+   "kind": "say",
+   "seg": "一",
+   "scene": "老校舍接待处（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "talk",
+    "arg": "托马斯"
+   },
+   "trigger_raw": "对话：托马斯"
+  },
+  "s1_15": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "一",
+   "scene": "老校舍接待处（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s1_16": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "一",
+   "scene": "老校舍接待处（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s1_17": {
+   "who": "托马斯",
+   "name": "name.3",
+   "kind": "say",
+   "seg": "一",
+   "scene": "老校舍接待处（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s1_18": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "一",
+   "scene": "老校舍接待处（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "talk",
+    "arg": "再次"
+   },
+   "trigger_raw": "对话（再次）"
+  },
+  "s2_01": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "二",
+   "scene": "静心室（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "other",
+    "arg": "和书桌交互"
+   },
+   "trigger_raw": "和书桌交互"
+  },
+  "s2_02": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "二",
+   "scene": "静心室（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s2_03": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "comm",
+   "seg": "二",
+   "scene": "静心室（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s2_04": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "二",
+   "scene": "静心室（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s2_05": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "comm",
+   "seg": "二",
+   "scene": "静心室（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s2_06": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "二",
+   "scene": "静心室（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "switched",
+    "arg": ""
+   },
+   "trigger_raw": "切换后"
+  },
+  "s2_07": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "二",
+   "scene": "街道（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "other",
+    "arg": "推门后"
+   },
+   "trigger_raw": "推门后"
+  },
+  "s2_08": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "二",
+   "scene": "街道（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s2_09": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "comm",
+   "seg": "二",
+   "scene": "街道（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_01": {
+   "who": "驻留者",
+   "name": "name.4",
+   "kind": "say",
+   "seg": "三",
+   "scene": "街道（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "pass",
+    "arg": ""
+   },
+   "trigger_raw": "路过"
+  },
+  "s3_02": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "三",
+   "scene": "广场（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "look",
+    "arg": "雕像"
+   },
+   "trigger_raw": "调查：雕像"
+  },
+  "s3_03": {
+   "who": "帕特",
+   "name": "name.5",
+   "kind": "say",
+   "seg": "三",
+   "scene": "广场边（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "talk",
+    "arg": "帕特"
+   },
+   "trigger_raw": "对话：帕特"
+  },
+  "s3_04": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "三",
+   "scene": "广场边（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_05": {
+   "who": "帕特",
+   "name": "name.5",
+   "kind": "say",
+   "seg": "三",
+   "scene": "广场边（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_06": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "三",
+   "scene": "广场边（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_07": {
+   "who": "帕特",
+   "name": "name.5",
+   "kind": "say",
+   "seg": "三",
+   "scene": "广场边（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_08": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "三",
+   "scene": "广场边（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_09": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "三",
+   "scene": "广场边（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_10": {
+   "who": "帕特",
+   "name": "name.5",
+   "kind": "say",
+   "seg": "三",
+   "scene": "广场边（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_10n1": {
+   "who": "帕特",
+   "name": "name.5",
+   "kind": "say",
+   "seg": "三",
+   "scene": "广场边（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_10n2": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "三",
+   "scene": "广场边（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_11": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "comm",
+   "seg": "三",
+   "scene": "广场边（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "other",
+    "arg": "帕特对话后"
+   },
+   "trigger_raw": "帕特对话后"
+  },
+  "s3_12": {
+   "who": "叙事者",
+   "name": "name.6",
+   "kind": "say",
+   "seg": "三",
+   "scene": "广场角落（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "talk",
+    "arg": "/路过"
+   },
+   "trigger_raw": "对话/路过"
+  },
+  "s3_13": {
+   "who": "叙事者",
+   "name": "name.6",
+   "kind": "say",
+   "seg": "三",
+   "scene": "广场角落（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_14": {
+   "who": "叙事者",
+   "name": "name.6",
+   "kind": "say",
+   "seg": "三",
+   "scene": "广场角落（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_15": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "三",
+   "scene": "广场角落（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_16": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "comm",
+   "seg": "三",
+   "scene": "街道（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "cond",
+    "arg": "帕特与叙事者对话完"
+   },
+   "trigger_raw": "条件：帕特与叙事者对话完"
+  },
+  "s3_17": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "三",
+   "scene": "一层走廊（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "switched",
+    "arg": ""
+   },
+   "trigger_raw": "切换后"
+  },
+  "s3_18": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "三",
+   "scene": "一层走廊（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "look",
+    "arg": "帕特"
+   },
+   "trigger_raw": "调查：帕特"
+  },
+  "s3_19": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "三",
+   "scene": "街道（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "pass",
+    "arg": ""
+   },
+   "trigger_raw": "路过"
+  },
+  "s3_20": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "三",
+   "scene": "电力室/走廊（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "look",
+    "arg": "配电箱"
+   },
+   "trigger_raw": "调查：配电箱"
+  },
+  "s3_21": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "三",
+   "scene": "街道（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "other",
+    "arg": "推闸后切回"
+   },
+   "trigger_raw": "推闸后切回"
+  },
+  "s3_22": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "三",
+   "scene": "街道深处（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "look",
+    "arg": "结界"
+   },
+   "trigger_raw": "调查：结界"
+  },
+  "s3_23": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "三",
+   "scene": "走廊深处（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "switched",
+    "arg": "调查"
+   },
+   "trigger_raw": "切换后调查"
+  },
+  "s3_24": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "三",
+   "scene": "街道深处（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "other",
+    "arg": "切回后"
+   },
+   "trigger_raw": "切回后"
+  },
+  "s3_25": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "三",
+   "scene": "老校舍后门外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "cond",
+    "arg": "切到现实探索"
+   },
+   "trigger_raw": "条件：切到现实探索"
+  },
+  "s3_26": {
+   "who": "艾琳",
+   "name": "name.7",
+   "kind": "say",
+   "seg": "三",
+   "scene": "老校舍后门外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "talk",
+    "arg": "艾琳"
+   },
+   "trigger_raw": "对话：艾琳"
+  },
+  "s3_27": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "三",
+   "scene": "老校舍后门外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_28": {
+   "who": "艾琳",
+   "name": "name.7",
+   "kind": "say",
+   "seg": "三",
+   "scene": "老校舍后门外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_29": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "三",
+   "scene": "老校舍后门外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_30": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "三",
+   "scene": "老校舍后门外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_31": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "三",
+   "scene": "街角小屋（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "look",
+    "arg": "米娅"
+   },
+   "trigger_raw": "调查：米娅"
+  },
+  "s3_32": {
+   "who": "米娅",
+   "name": "name.8",
+   "kind": "say",
+   "seg": "三",
+   "scene": "街角小屋（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_33": {
+   "who": "幻影艾琳",
+   "name": "name.9",
+   "kind": "say",
+   "seg": "三",
+   "scene": "街角小屋（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_34": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "三",
+   "scene": "街角小屋（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_35": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "三",
+   "scene": "走廊（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "switched",
+    "arg": ""
+   },
+   "trigger_raw": "切换后"
+  },
+  "s3_36": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "三",
+   "scene": "走廊（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_37": {
+   "who": "艾琳",
+   "name": "name.7",
+   "kind": "say",
+   "seg": "三",
+   "scene": "走廊（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_38": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "三",
+   "scene": "走廊（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_39": {
+   "who": "艾琳",
+   "name": "name.7",
+   "kind": "say",
+   "seg": "三",
+   "scene": "走廊（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_40": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "三",
+   "scene": "走廊（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_41": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "comm",
+   "seg": "三",
+   "scene": "走廊（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_42": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "三",
+   "scene": "街尾/走廊尽头",
+   "mood": "",
+   "trigger": {
+    "type": "look",
+    "arg": "雾墙"
+   },
+   "trigger_raw": "调查：雾墙"
+  },
+  "s3_43": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "三",
+   "scene": "走廊尽头（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "switched",
+    "arg": ""
+   },
+   "trigger_raw": "切换后"
+  },
+  "s3_44": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "三",
+   "scene": "广场台阶（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "look",
+    "arg": "诺亚"
+   },
+   "trigger_raw": "调查：诺亚"
+  },
+  "s3_45": {
+   "who": "诺亚",
+   "name": "name.10",
+   "kind": "say",
+   "seg": "三",
+   "scene": "广场台阶（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "talk",
+    "arg": "诺亚"
+   },
+   "trigger_raw": "对话：诺亚"
+  },
+  "s3_46": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "三",
+   "scene": "广场台阶（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_47": {
+   "who": "诺亚",
+   "name": "name.10",
+   "kind": "say",
+   "seg": "三",
+   "scene": "广场台阶（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_48": {
+   "who": "诺亚",
+   "name": "name.10",
+   "kind": "say",
+   "seg": "三",
+   "scene": "广场台阶（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_49": {
+   "who": "诺亚",
+   "name": "name.10",
+   "kind": "say",
+   "seg": "三",
+   "scene": "广场台阶（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_50": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "三",
+   "scene": "广场台阶（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s3_51": {
+   "who": "外联组学生",
+   "name": "name.11",
+   "kind": "say",
+   "seg": "三",
+   "scene": "街角（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "talk",
+    "arg": ""
+   },
+   "trigger_raw": "对话"
+  },
+  "s3_52": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "三",
+   "scene": "二层走廊（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "look",
+    "arg": "二楼铁栅门"
+   },
+   "trigger_raw": "调查：二楼铁栅门"
+  },
+  "s4_01": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "四",
+   "scene": "地下室（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "auto",
+    "arg": ""
+   },
+   "trigger_raw": "自动"
+  },
+  "s4_02": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "四",
+   "scene": "地下室研究室（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "switched",
+    "arg": ""
+   },
+   "trigger_raw": "切换后"
+  },
+  "s4_03": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "四",
+   "scene": "地下室研究室（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "look",
+    "arg": "实验台"
+   },
+   "trigger_raw": "调查：实验台"
+  },
+  "s4_04": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "四",
+   "scene": "地下室研究室（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s4_05": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "四",
+   "scene": "地下室研究室（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "auto",
+    "arg": ""
+   },
+   "trigger_raw": "自动"
+  },
+  "s4_06": {
+   "who": "记忆碎片",
+   "name": "name.12",
+   "kind": "say",
+   "seg": "四",
+   "scene": "地下室研究室（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s4_07": {
+   "who": "记忆碎片",
+   "name": "name.12",
+   "kind": "say",
+   "seg": "四",
+   "scene": "地下室研究室（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s4_08": {
+   "who": "记忆碎片",
+   "name": "name.12",
+   "kind": "say",
+   "seg": "四",
+   "scene": "地下室研究室（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s4_09": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "四",
+   "scene": "地下室研究室（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s4_10": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "四",
+   "scene": "地下室研究室（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s4_11": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "四",
+   "scene": "地下室研究室（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "look",
+    "arg": "书架夹缝"
+   },
+   "trigger_raw": "调查：书架夹缝"
+  },
+  "s4_12": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "四",
+   "scene": "地下室研究室（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s4_13": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "四",
+   "scene": "地下室研究室（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "look",
+    "arg": "指令单"
+   },
+   "trigger_raw": "调查：指令单"
+  },
+  "s4_14": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "四",
+   "scene": "地下室走廊（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "other",
+    "arg": "离开地下室"
+   },
+   "trigger_raw": "离开地下室"
+  },
+  "s4_15": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "comm",
+   "seg": "四",
+   "scene": "地下室走廊（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s4_15n1": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "comm",
+   "seg": "四",
+   "scene": "地下室走廊（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s5_01": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "五",
+   "scene": "二楼楼梯口（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "look",
+    "arg": ""
+   },
+   "trigger_raw": "调查"
+  },
+  "s5_02": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "五",
+   "scene": "一层走廊（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "other",
+    "arg": "停留后"
+   },
+   "trigger_raw": "停留后"
+  },
+  "s5_03": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "五",
+   "scene": "二楼走廊",
+   "mood": "",
+   "trigger": {
+    "type": "other",
+    "arg": "触发火警后"
+   },
+   "trigger_raw": "触发火警后"
+  },
+  "s5_04": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "五",
+   "scene": "二楼办公室",
+   "mood": "",
+   "trigger": {
+    "type": "look",
+    "arg": "办公桌"
+   },
+   "trigger_raw": "调查：办公桌"
+  },
+  "s5_05": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "五",
+   "scene": "二楼办公室",
+   "mood": "",
+   "trigger": {
+    "type": "look",
+    "arg": "抽屉"
+   },
+   "trigger_raw": "调查：抽屉"
+  },
+  "s5_06": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "五",
+   "scene": "二楼办公室",
+   "mood": "",
+   "trigger": {
+    "type": "look",
+    "arg": "书柜暗格"
+   },
+   "trigger_raw": "调查：书柜暗格"
+  },
+  "s5_07": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "五",
+   "scene": "二楼办公室",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s5_08": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "五",
+   "scene": "二楼办公室",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s5_09": {
+   "who": "巡逻执事",
+   "name": "name.13",
+   "kind": "say",
+   "seg": "五",
+   "scene": "二楼走廊",
+   "mood": "",
+   "trigger": {
+    "type": "other",
+    "arg": "离开办公室时"
+   },
+   "trigger_raw": "离开办公室时"
+  },
+  "s5_10": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "五",
+   "scene": "一楼接待处（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "auto",
+    "arg": ""
+   },
+   "trigger_raw": "自动"
+  },
+  "s5_11": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "五",
+   "scene": "老校舍外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "other",
+    "arg": "汇报：会长"
+   },
+   "trigger_raw": "汇报：会长"
+  },
+  "s5_12": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "seg": "五",
+   "scene": "老校舍外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s5_13": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "五",
+   "scene": "老校舍外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s5_14": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "seg": "五",
+   "scene": "老校舍外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s5_14n1": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "seg": "五",
+   "scene": "老校舍外（现实）",
+   "mood": "严肃",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s5_15": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "seg": "五",
+   "scene": "老校舍外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s5_16": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "五",
+   "scene": "老校舍外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s5_17": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "五",
+   "scene": "老校舍外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s5_18": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "seg": "五",
+   "scene": "老校舍外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s5_19": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "五",
+   "scene": "老校舍外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s5_20": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "seg": "五",
+   "scene": "老校舍外（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s5_20n1": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "seg": "五",
+   "scene": "老校舍外（现实）",
+   "mood": "严肃",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s5_20n2": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "五",
+   "scene": "老校舍外（现实）",
+   "mood": "认真",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s6_01": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "六",
+   "scene": "旧图书馆门厅（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "auto",
+    "arg": ""
+   },
+   "trigger_raw": "自动"
+  },
+  "s6_02": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "六",
+   "scene": "旧图书馆走廊（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s6_03": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "六",
+   "scene": "旧图书馆走廊（现实）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s6_04": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "六",
+   "scene": "旧图书馆走廊（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s6_05": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "六",
+   "scene": "广播室（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "other",
+    "arg": "进入广播室"
+   },
+   "trigger_raw": "进入广播室"
+  },
+  "s6_06": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "六",
+   "scene": "广播室（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "x_broadcast_2": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "",
+   "scene": "",
+   "extra": true,
+   "trigger": {
+    "type": "code"
+   },
+   "trigger_raw": ""
+  },
+  "x_broadcast_3": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "",
+   "scene": "",
+   "extra": true,
+   "trigger": {
+    "type": "code"
+   },
+   "trigger_raw": ""
+  },
+  "s6_08": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "六",
+   "scene": "旧图书馆大厅（阿卡迪亚）",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s7_01": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "other",
+    "arg": "进入微光后"
+   },
+   "trigger_raw": "进入微光后"
+  },
+  "s7_02": {
+   "who": "碎片一（塞缪尔）",
+   "name": "name.14",
+   "kind": "say",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "look",
+    "arg": "碎片一"
+   },
+   "trigger_raw": "调查：碎片一"
+  },
+  "s7_03": {
+   "who": "碎片一（少女拉普拉斯）",
+   "name": "name.15",
+   "kind": "say",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s7_04": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "look",
+    "arg": "碎片二"
+   },
+   "trigger_raw": "调查：碎片二"
+  },
+  "s7_05": {
+   "who": "碎片二（拉普拉斯）",
+   "name": "name.16",
+   "kind": "say",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s7_06": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "look",
+    "arg": "碎片三"
+   },
+   "trigger_raw": "调查：碎片三"
+  },
+  "s7_07": {
+   "who": "碎片三（阿斯塔）",
+   "name": "name.17",
+   "kind": "say",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s7_08": {
+   "who": "碎片三（拉普拉斯）",
+   "name": "name.18",
+   "kind": "say",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s7_09": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s7_10": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "look",
+    "arg": "碎片四"
+   },
+   "trigger_raw": "调查：碎片四"
+  },
+  "s7_11": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "other",
+    "arg": "四幕看完后"
+   },
+   "trigger_raw": "四幕看完后"
+  },
+  "s7_12": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s7_13": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "other",
+    "arg": "走向窗边"
+   },
+   "trigger_raw": "走向窗边"
+  },
+  "s7_14": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "talk",
+    "arg": "拉普拉斯"
+   },
+   "trigger_raw": "对话：拉普拉斯"
+  },
+  "s7_15": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s7_16": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s7_17": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s7_18": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s7_19": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s7_20": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s7_21": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s7_22": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s7_23": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s7_24": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "chain"
+   },
+   "trigger_raw": "接上句"
+  },
+  "s7_25": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "七",
+   "scene": "阿卡迪亚底层碎片",
+   "mood": "",
+   "trigger": {
+    "type": "other",
+    "arg": "结局交互"
+   },
+   "trigger_raw": "结局交互"
+  },
+  "x_missing": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "",
+   "scene": "",
+   "extra": true,
+   "trigger": {
+    "type": "code"
+   },
+   "trigger_raw": ""
+  },
+  "x_missing_look": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "",
+   "scene": "",
+   "extra": true,
+   "trigger": {
+    "type": "code"
+   },
+   "trigger_raw": ""
+  },
+  "x_missing_talk": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "seg": "",
+   "scene": "",
+   "extra": true,
+   "trigger": {
+    "type": "code"
+   },
+   "trigger_raw": ""
+  },
+  "x_broadcast_fall": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "",
+   "scene": "",
+   "extra": true,
+   "trigger": {
+    "type": "code"
+   },
+   "trigger_raw": ""
+  },
+  "x_broadcast_grip": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "seg": "",
+   "scene": "",
+   "extra": true,
+   "trigger": {
+    "type": "code"
+   },
+   "trigger_raw": ""
+  },
+  "d0_01": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d0 开场：白手套决斗",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d0_02": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d0 开场：白手套决斗",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d0_03": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d0 开场：白手套决斗",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d0_04": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d0 开场：白手套决斗",
+   "need": "",
+   "claim": true,
+   "mood": "冷笑"
+  },
+  "d0_05": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "court": true,
+   "what": "d0 开场：白手套决斗",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d0_06": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d0 开场：白手套决斗",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d0_06n1": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "court": true,
+   "what": "d0 开场：白手套决斗",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d0_07": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d0 开场：白手套决斗",
+   "need": "item_09",
+   "claim": false,
+   "mood": ""
+  },
+  "d0_08": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d0 开场：白手套决斗",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d0_09": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d0 开场：白手套决斗",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d0_10": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d0 开场：白手套决斗",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d0_11": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d0 开场：白手套决斗",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d0_12": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d0 开场：白手套决斗",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d0_13": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d0 开场：白手套决斗",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d0_14": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d0 开场：白手套决斗",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d0_15": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d0 开场：白手套决斗",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d0_16": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d0 开场：白手套决斗",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d1_01": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d1 自由的伪善",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d1_02": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d1 自由的伪善",
+   "need": "",
+   "claim": true,
+   "mood": "冷笑"
+  },
+  "d1_02n1": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "court": true,
+   "what": "d1 自由的伪善",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d1_03": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d1 自由的伪善",
+   "need": "item_07",
+   "claim": false,
+   "mood": ""
+  },
+  "d1_04": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d1 自由的伪善",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d1_05": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d1 自由的伪善",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d1_06": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d1 自由的伪善",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d1_07": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d1 自由的伪善",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d1_08": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d1 自由的伪善",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d1_09": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d1 自由的伪善",
+   "need": "",
+   "claim": true,
+   "mood": "冷笑"
+  },
+  "d1_10": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d1 自由的伪善",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d1_11": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "court": true,
+   "what": "d1 自由的伪善",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d1_12": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d1 自由的伪善",
+   "need": "item_06",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d1_12n1": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d1 自由的伪善",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d1_12n2": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d1 自由的伪善",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d2_01": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d2 绝望现实与红字断言",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d2_02": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d2 绝望现实与红字断言",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d2_03": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d2 绝望现实与红字断言",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d2_04": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d2 绝望现实与红字断言",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d2_05": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d2 绝望现实与红字断言",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d2_06": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d2 绝望现实与红字断言",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d2_07": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d2 绝望现实与红字断言",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d2_08": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d2 绝望现实与红字断言",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d2_09": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d2 绝望现实与红字断言",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d2_10": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d2 绝望现实与红字断言",
+   "need": "",
+   "claim": true,
+   "mood": "冷笑"
+  },
+  "d2_12": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "court": true,
+   "what": "d2 绝望现实与红字断言",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d2_13": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d2 绝望现实与红字断言",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d2_13n1": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "court": true,
+   "what": "d2 绝望现实与红字断言",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d3_01": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "person_pat",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_02": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_03": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_04": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d3_05": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "item_04",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_06": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_07": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_08": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_09": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_10": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_11": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d3_12": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_13": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_14": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_15": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_16": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": true,
+   "mood": "冷笑"
+  },
+  "d3_16n1": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d3_17": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "item_04",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_18": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_19": {
+   "who": "信众",
+   "name": "name.20",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_19n1": {
+   "who": "执事",
+   "name": "name.21",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_20": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_21": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_22": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": "动摇"
+  },
+  "d3_23": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_24": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d3_25": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": true,
+   "mood": "冷笑"
+  },
+  "d3_25n1": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "court": true,
+   "what": "d3 帕特·米勒",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d4_01": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d4 走廊两侧的姐妹",
+   "need": "person_mia|person_eileen",
+   "claim": false,
+   "mood": ""
+  },
+  "d4_02": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d4 走廊两侧的姐妹",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d4_03": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d4 走廊两侧的姐妹",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d4_04": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d4 走廊两侧的姐妹",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d4_05": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d4 走廊两侧的姐妹",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d4_06": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d4 走廊两侧的姐妹",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d4_07": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d4 走廊两侧的姐妹",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d4_08": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d4 走廊两侧的姐妹",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d4_09": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d4 走廊两侧的姐妹",
+   "need": "",
+   "claim": false,
+   "mood": "动摇"
+  },
+  "d4_10": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "court": true,
+   "what": "d4 走廊两侧的姐妹",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d4_11": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d4 走廊两侧的姐妹",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d4_12": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d4 走廊两侧的姐妹",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d4_13": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d4 走廊两侧的姐妹",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d4_15": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "court": true,
+   "what": "d4 走廊两侧的姐妹",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d4_16": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d4 走廊两侧的姐妹",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d4_17": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d4 走廊两侧的姐妹",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d5_01": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": true,
+   "mood": "冷笑"
+  },
+  "d5_02": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_02n1": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d5_03": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "person_noah",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_04": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_05": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_06": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_07": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d5_08": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_09": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": "动摇"
+  },
+  "d5_10": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": "动摇"
+  },
+  "d5_11": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_12": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_13": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_14": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_15": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_16": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_17": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d5_18": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": true,
+   "mood": "动摇"
+  },
+  "d5_18n1": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d5_19": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "item_10",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d5_20": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d5_21": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_22": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_23": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_23n1": {
+   "who": "信众",
+   "name": "name.20",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_23n2": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_24": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": "愤怒"
+  },
+  "d5_25": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_26": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_27": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d5_28": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d5_29": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d5 逻辑锁死：诺亚的失忆记忆",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d6_01": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": true,
+   "mood": "愤怒"
+  },
+  "d6_01n1": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d6_02": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "item_08",
+   "claim": false,
+   "mood": ""
+  },
+  "d6_03": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d6_04": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": true,
+   "mood": "动摇"
+  },
+  "d6_04n1": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d6_05": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "item_08",
+   "claim": false,
+   "mood": ""
+  },
+  "d6_06": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d6_07": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d6_08": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d6_08n1": {
+   "who": "信众",
+   "name": "name.20",
+   "kind": "say",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d6_08n2": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d6_08n3": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": false,
+   "mood": "崩溃"
+  },
+  "d6_09": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d6_10": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d6_11": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d6_12": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d6_13": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d6_14": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d6_15": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d6_16": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": false,
+   "mood": "崩溃"
+  },
+  "d6_17": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "d6 直指人心（排斥异物反转）",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d7_01": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d7 暴走与破壁",
+   "need": "",
+   "claim": false,
+   "mood": "崩溃"
+  },
+  "d7_02": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d7 暴走与破壁",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d7_03": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "court": true,
+   "what": "d7 暴走与破壁",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "d7_04": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d7 暴走与破壁",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d7_06": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "court": true,
+   "what": "d7 暴走与破壁",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d7_07": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d7 暴走与破壁",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d7_08": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "court": true,
+   "what": "d7 暴走与破壁",
+   "need": "",
+   "claim": false,
+   "mood": "动摇"
+  },
+  "d7_09": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "court": true,
+   "what": "d7 暴走与破壁",
+   "need": "",
+   "claim": false,
+   "mood": "严肃"
+  },
+  "d7_10": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "court": true,
+   "what": "d7 暴走与破壁",
+   "need": "",
+   "claim": false,
+   "mood": "愤怒"
+  },
+  "d7_11": {
+   "who": "",
+   "name": "",
+   "kind": "narr",
+   "court": true,
+   "what": "d7 暴走与破壁",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "d7_12": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "court": true,
+   "what": "d7 暴走与破壁",
+   "need": "",
+   "claim": false,
+   "mood": "严肃"
+  },
+  "d7_12n1": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "mono",
+   "court": true,
+   "what": "d7 暴走与破壁",
+   "need": "",
+   "claim": false,
+   "mood": "认真"
+  },
+  "s6_09": {
+   "who": "维恩",
+   "name": "name.1",
+   "kind": "say",
+   "court": true,
+   "what": "咒语与崩解",
+   "need": "item_05",
+   "claim": false,
+   "mood": "认真"
+  },
+  "s6_10": {
+   "who": "",
+   "name": "",
+   "kind": "stage",
+   "court": true,
+   "what": "咒语与崩解",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "s6_11": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "court": true,
+   "what": "咒语与崩解",
+   "need": "",
+   "claim": false,
+   "mood": ""
+  },
+  "x_wrong": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "seg": "",
+   "scene": "",
+   "extra": true,
+   "trigger": {
+    "type": "code"
+   },
+   "trigger_raw": ""
+  },
+  "x_wrong_2": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "seg": "",
+   "scene": "",
+   "extra": true,
+   "trigger": {
+    "type": "code"
+   },
+   "trigger_raw": ""
+  },
+  "x_wrong_3": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "seg": "",
+   "scene": "",
+   "extra": true,
+   "trigger": {
+    "type": "code"
+   },
+   "trigger_raw": ""
+  },
+  "x_wrong_4": {
+   "who": "拉普拉斯",
+   "name": "name.19",
+   "kind": "say",
+   "seg": "",
+   "scene": "",
+   "extra": true,
+   "trigger": {
+    "type": "code"
+   },
+   "trigger_raw": ""
+  }
+ },
+ "chains": {
+  "s1_01": [
+   "s1_01",
+   "s1_02",
+   "s1_03",
+   "s1_04",
+   "s1_05"
+  ],
+  "s1_06": [
+   "s1_06"
+  ],
+  "s1_07": [
+   "s1_07",
+   "s1_08",
+   "s1_09",
+   "s1_10",
+   "s1_11",
+   "s1_12"
+  ],
+  "s1_13": [
+   "s1_13"
+  ],
+  "s1_14": [
+   "s1_14",
+   "s1_15",
+   "s1_16",
+   "s1_17"
+  ],
+  "s1_18": [
+   "s1_18"
+  ],
+  "s2_01": [
+   "s2_01",
+   "s2_02",
+   "s2_03",
+   "s2_04",
+   "s2_05"
+  ],
+  "s2_06": [
+   "s2_06"
+  ],
+  "s2_07": [
+   "s2_07",
+   "s2_08",
+   "s2_09"
+  ],
+  "s3_01": [
+   "s3_01"
+  ],
+  "s3_02": [
+   "s3_02"
+  ],
+  "s3_03": [
+   "s3_03",
+   "s3_04",
+   "s3_05",
+   "s3_06",
+   "s3_07",
+   "s3_08",
+   "s3_09",
+   "s3_10",
+   "s3_10n1",
+   "s3_10n2"
+  ],
+  "s3_11": [
+   "s3_11"
+  ],
+  "s3_12": [
+   "s3_12",
+   "s3_13",
+   "s3_14",
+   "s3_15"
+  ],
+  "s3_16": [
+   "s3_16"
+  ],
+  "s3_17": [
+   "s3_17"
+  ],
+  "s3_18": [
+   "s3_18"
+  ],
+  "s3_19": [
+   "s3_19"
+  ],
+  "s3_20": [
+   "s3_20"
+  ],
+  "s3_21": [
+   "s3_21"
+  ],
+  "s3_22": [
+   "s3_22"
+  ],
+  "s3_23": [
+   "s3_23"
+  ],
+  "s3_24": [
+   "s3_24"
+  ],
+  "s3_25": [
+   "s3_25"
+  ],
+  "s3_26": [
+   "s3_26",
+   "s3_27",
+   "s3_28",
+   "s3_29",
+   "s3_30"
+  ],
+  "s3_31": [
+   "s3_31",
+   "s3_32",
+   "s3_33",
+   "s3_34"
+  ],
+  "s3_35": [
+   "s3_35",
+   "s3_36",
+   "s3_37",
+   "s3_38",
+   "s3_39",
+   "s3_40",
+   "s3_41"
+  ],
+  "s3_42": [
+   "s3_42"
+  ],
+  "s3_43": [
+   "s3_43"
+  ],
+  "s3_44": [
+   "s3_44"
+  ],
+  "s3_45": [
+   "s3_45",
+   "s3_46",
+   "s3_47",
+   "s3_48",
+   "s3_49",
+   "s3_50"
+  ],
+  "s3_51": [
+   "s3_51"
+  ],
+  "s3_52": [
+   "s3_52"
+  ],
+  "s4_01": [
+   "s4_01"
+  ],
+  "s4_02": [
+   "s4_02"
+  ],
+  "s4_03": [
+   "s4_03",
+   "s4_04"
+  ],
+  "s4_05": [
+   "s4_05",
+   "s4_06",
+   "s4_07",
+   "s4_08",
+   "s4_09",
+   "s4_10"
+  ],
+  "s4_11": [
+   "s4_11",
+   "s4_12"
+  ],
+  "s4_13": [
+   "s4_13"
+  ],
+  "s4_14": [
+   "s4_14",
+   "s4_15",
+   "s4_15n1"
+  ],
+  "s5_01": [
+   "s5_01"
+  ],
+  "s5_02": [
+   "s5_02"
+  ],
+  "s5_03": [
+   "s5_03"
+  ],
+  "s5_04": [
+   "s5_04"
+  ],
+  "s5_05": [
+   "s5_05"
+  ],
+  "s5_06": [
+   "s5_06",
+   "s5_07",
+   "s5_08"
+  ],
+  "s5_09": [
+   "s5_09"
+  ],
+  "s5_10": [
+   "s5_10"
+  ],
+  "s5_11": [
+   "s5_11",
+   "s5_12",
+   "s5_13",
+   "s5_14",
+   "s5_14n1",
+   "s5_15",
+   "s5_16",
+   "s5_17",
+   "s5_18",
+   "s5_19",
+   "s5_20",
+   "s5_20n1",
+   "s5_20n2"
+  ],
+  "s6_01": [
+   "s6_01",
+   "s6_02",
+   "s6_03",
+   "s6_04"
+  ],
+  "s6_05": [
+   "s6_05",
+   "s6_06",
+   "s6_08"
+  ],
+  "x_broadcast_2": [
+   "x_broadcast_2"
+  ],
+  "x_broadcast_3": [
+   "x_broadcast_3"
+  ],
+  "s7_01": [
+   "s7_01"
+  ],
+  "s7_02": [
+   "s7_02",
+   "s7_03"
+  ],
+  "s7_04": [
+   "s7_04",
+   "s7_05"
+  ],
+  "s7_06": [
+   "s7_06",
+   "s7_07",
+   "s7_08",
+   "s7_09"
+  ],
+  "s7_10": [
+   "s7_10"
+  ],
+  "s7_11": [
+   "s7_11",
+   "s7_12"
+  ],
+  "s7_13": [
+   "s7_13"
+  ],
+  "s7_14": [
+   "s7_14",
+   "s7_15",
+   "s7_16",
+   "s7_17",
+   "s7_18",
+   "s7_19",
+   "s7_20",
+   "s7_21",
+   "s7_22",
+   "s7_23",
+   "s7_24"
+  ],
+  "s7_25": [
+   "s7_25"
+  ],
+  "x_missing": [
+   "x_missing"
+  ],
+  "x_missing_look": [
+   "x_missing_look"
+  ],
+  "x_missing_talk": [
+   "x_missing_talk"
+  ],
+  "x_broadcast_fall": [
+   "x_broadcast_fall"
+  ],
+  "x_broadcast_grip": [
+   "x_broadcast_grip"
+  ],
+  "x_wrong": [
+   "x_wrong"
+  ],
+  "x_wrong_2": [
+   "x_wrong_2"
+  ],
+  "x_wrong_3": [
+   "x_wrong_3"
+  ],
+  "x_wrong_4": [
+   "x_wrong_4"
+  ]
+ },
+ "court": [
+  "d0_01",
+  "d0_02",
+  "d0_03",
+  "d0_04",
+  "d0_05",
+  "d0_06",
+  "d0_06n1",
+  "d0_07",
+  "d0_08",
+  "d0_09",
+  "d0_10",
+  "d0_11",
+  "d0_12",
+  "d0_13",
+  "d0_14",
+  "d0_15",
+  "d0_16",
+  "d1_01",
+  "d1_02",
+  "d1_02n1",
+  "d1_03",
+  "d1_04",
+  "d1_05",
+  "d1_06",
+  "d1_07",
+  "d1_08",
+  "d1_09",
+  "d1_10",
+  "d1_11",
+  "d1_12",
+  "d1_12n1",
+  "d1_12n2",
+  "d2_01",
+  "d2_02",
+  "d2_03",
+  "d2_04",
+  "d2_05",
+  "d2_06",
+  "d2_07",
+  "d2_08",
+  "d2_09",
+  "d2_10",
+  "d2_12",
+  "d2_13",
+  "d2_13n1",
+  "d3_01",
+  "d3_02",
+  "d3_03",
+  "d3_04",
+  "d3_05",
+  "d3_06",
+  "d3_07",
+  "d3_08",
+  "d3_09",
+  "d3_10",
+  "d3_11",
+  "d3_12",
+  "d3_13",
+  "d3_14",
+  "d3_15",
+  "d3_16",
+  "d3_16n1",
+  "d3_17",
+  "d3_18",
+  "d3_19",
+  "d3_19n1",
+  "d3_20",
+  "d3_21",
+  "d3_22",
+  "d3_23",
+  "d3_24",
+  "d3_25",
+  "d3_25n1",
+  "d4_01",
+  "d4_02",
+  "d4_03",
+  "d4_04",
+  "d4_05",
+  "d4_06",
+  "d4_07",
+  "d4_08",
+  "d4_09",
+  "d4_10",
+  "d4_11",
+  "d4_12",
+  "d4_13",
+  "d4_15",
+  "d4_16",
+  "d4_17",
+  "d5_01",
+  "d5_02",
+  "d5_02n1",
+  "d5_03",
+  "d5_04",
+  "d5_05",
+  "d5_06",
+  "d5_07",
+  "d5_08",
+  "d5_09",
+  "d5_10",
+  "d5_11",
+  "d5_12",
+  "d5_13",
+  "d5_14",
+  "d5_15",
+  "d5_16",
+  "d5_17",
+  "d5_18",
+  "d5_18n1",
+  "d5_19",
+  "d5_20",
+  "d5_21",
+  "d5_22",
+  "d5_23",
+  "d5_23n1",
+  "d5_23n2",
+  "d5_24",
+  "d5_25",
+  "d5_26",
+  "d5_27",
+  "d5_28",
+  "d5_29",
+  "d6_01",
+  "d6_01n1",
+  "d6_02",
+  "d6_03",
+  "d6_04",
+  "d6_04n1",
+  "d6_05",
+  "d6_06",
+  "d6_07",
+  "d6_08",
+  "d6_08n1",
+  "d6_08n2",
+  "d6_08n3",
+  "d6_09",
+  "d6_10",
+  "d6_11",
+  "d6_12",
+  "d6_13",
+  "d6_14",
+  "d6_15",
+  "d6_16",
+  "d6_17",
+  "d7_01",
+  "d7_02",
+  "d7_03",
+  "d7_04",
+  "d7_06",
+  "d7_07",
+  "d7_08",
+  "d7_09",
+  "d7_10",
+  "d7_11",
+  "d7_12",
+  "d7_12n1",
+  "s6_09",
+  "s6_10",
+  "s6_11"
+ ]
+}

@@ -1,0 +1,120 @@
+[
+ {
+  "id": "person_asta",
+  "name": "person_asta.name",
+  "desc": "person_asta.desc",
+  "unlock": "s1_07",
+  "updates": [
+   {
+    "after": "s4_15",
+    "key": "person_asta.desc.1"
+   },
+   {
+    "after": "d7_08",
+    "key": "person_asta.desc.2"
+   }
+  ]
+ },
+ {
+  "id": "person_thomas",
+  "name": "person_thomas.name",
+  "desc": "person_thomas.desc",
+  "unlock": "s1_14",
+  "updates": [
+   {
+    "after": "s5_10",
+    "key": "person_thomas.desc.1"
+   }
+  ]
+ },
+ {
+  "id": "person_pat",
+  "name": "person_pat.name",
+  "desc": "person_pat.desc",
+  "unlock": "s3_03",
+  "updates": [
+   {
+    "after": "s3_18",
+    "key": "person_pat.desc.1"
+   },
+   {
+    "after": "s4_11",
+    "key": "person_pat.desc.2"
+   },
+   {
+    "after": "d3_03",
+    "key": "person_pat.desc.3"
+   }
+  ]
+ },
+ {
+  "id": "person_narrator",
+  "name": "person_narrator.name",
+  "desc": "person_narrator.desc",
+  "unlock": "s3_12",
+  "updates": []
+ },
+ {
+  "id": "person_eileen",
+  "name": "person_eileen.name",
+  "desc": "person_eileen.desc",
+  "unlock": "s3_26",
+  "updates": [
+   {
+    "after": "s3_41",
+    "key": "person_eileen.desc.1"
+   }
+  ]
+ },
+ {
+  "id": "person_mia",
+  "name": "person_mia.name",
+  "desc": "person_mia.desc",
+  "unlock": "s3_32",
+  "updates": [
+   {
+    "after": "s3_40",
+    "key": "person_mia.desc.1"
+   }
+  ]
+ },
+ {
+  "id": "person_noah",
+  "name": "person_noah.name",
+  "desc": "person_noah.desc",
+  "unlock": "s3_45",
+  "updates": []
+ },
+ {
+  "id": "person_laplace",
+  "name": "person_laplace.name",
+  "desc": "person_laplace.desc",
+  "unlock": "s4_15",
+  "updates": [
+   {
+    "after": "s5_09",
+    "key": "person_laplace.desc.1"
+   },
+   {
+    "after": "d0_03",
+    "key": "person_laplace.desc.2"
+   }
+  ]
+ },
+ {
+  "id": "person_samuel",
+  "name": "person_samuel.name",
+  "desc": "person_samuel.desc",
+  "unlock": "s3_02",
+  "updates": [
+   {
+    "after": "s4_03",
+    "key": "person_samuel.desc.1"
+   },
+   {
+    "after": "s5_07",
+    "key": "person_samuel.desc.2"
+   }
+  ]
+ }
+]

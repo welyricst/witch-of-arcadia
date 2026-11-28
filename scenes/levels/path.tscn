@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/level.gd" id="1_level"]
+[ext_resource type="Script" path="res://scripts/entity.gd" id="2_entity"]
+
+[node name="Path" type="Node2D"]
+script = ExtResource("1_level")
+bg_real = "path"
+rain = true
+ambience = Array[String](["rain_window"])
+ambience_db = Array[float]([-6.0])
+exit_left = "campus:right"
+exit_right = "oldhouse_front:left"
+bgm = "campus"
+
+[node name="Spawns" type="Node2D" parent="."]
+
+[node name="left" type="Marker2D" parent="Spawns"]
+position = Vector2(60, 372)
+
+[node name="right" type="Marker2D" parent="Spawns"]
+position = Vector2(708, 372)

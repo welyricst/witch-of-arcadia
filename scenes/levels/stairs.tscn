@@ -1,0 +1,39 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/stairs.gd" id="1_level"]
+[ext_resource type="Script" path="res://scripts/entity.gd" id="2_entity"]
+
+[node name="Stairs" type="Node2D"]
+script = ExtResource("1_level")
+bg_real = "stairs_real"
+bg_mind = "stairs_mind"
+wall_left = 286.0
+bgm = "town"
+
+[node name="Spawns" type="Node2D" parent="."]
+
+[node name="arch" type="Marker2D" parent="Spawns"]
+position = Vector2(650, 372)
+
+[node name="up" type="Marker2D" parent="Spawns"]
+position = Vector2(330, 372)
+
+[node name="Down" type="Node2D" parent="."]
+position = Vector2(690, 372)
+script = ExtResource("2_entity")
+id = "down"
+kind = "ob"
+prompt = "ui.go_to"
+prompt_arg = "place.street"
+marker_height = 220.0
+reach = 50.0
+
+[node name="Up" type="Node2D" parent="."]
+position = Vector2(300, 372)
+script = ExtResource("2_entity")
+id = "up"
+kind = "ob"
+prompt = "ui.go_to"
+prompt_arg = "place.corridor2"
+marker_height = 200.0
+reach = 50.0

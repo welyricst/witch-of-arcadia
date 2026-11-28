@@ -1,0 +1,76 @@
+The Witch of Arcadia
+— Where the Bitter Fades —
+
+
+
+Design & Writing
+WeLyricsT
+
+Programming
+WeLyricsT
+
+Character Art
+E.C. Idle  Working Rat
+
+Environment Art
+E.C. Idle  Working Rat
+
+Sound Design & Recording
+WeLyricsT  E.C. Idle
+
+English Localization
+WeLyricsT
+
+Created with assistance from Claude Code and Codex
+
+
+
+Music
+
+轶事性知识
+Lantern
+洛卡德物质交换
+Disease
+命题性知识
+南方尘埃
+缧绁
+by 乌鸦Producer
+
+小镇
+by 黑曜
+
+
+
+Sound Effects
+
+Kenney (CC0)
+Footsteps on different surfaces by congusbongus (CC-BY 3.0)
+  — Water Footsteps by EminYILDIRIM, footstep-concrete by swuing (freesound.org)
+Sonniss GDC Game Audio Bundle
+Freesound (CC0): xyzr_kx  Breviceps  geoneo0  IanStarGem
+
+
+
+Font
+
+Fusion Pixel 12px
+Font: Fusion Pixel by TakWolf (SIL OFL 1.1)
+
+
+
+Special Thanks
+
+fish40
+Laplace
+
+
+
+Made for GitHub Game Off 2026
+
+© 2026 Witches Never Sleep
+
+Thank you for playing!
+
+
+
+Made with Godot Engine

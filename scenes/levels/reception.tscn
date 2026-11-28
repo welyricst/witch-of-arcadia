@@ -1,0 +1,51 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/reception.gd" id="1_level"]
+[ext_resource type="Script" path="res://scripts/entity.gd" id="2_entity"]
+
+[node name="Reception" type="Node2D"]
+script = ExtResource("1_level")
+ground = "wood"
+bg_real = "reception"
+bgm = "town"
+
+[node name="Spawns" type="Node2D" parent="."]
+
+[node name="door" type="Marker2D" parent="Spawns"]
+position = Vector2(70, 372)
+
+[node name="inner" type="Marker2D" parent="Spawns"]
+position = Vector2(590, 372)
+
+[node name="Exit" type="Node2D" parent="."]
+position = Vector2(70, 372)
+script = ExtResource("2_entity")
+id = "exit"
+kind = "ob"
+prompt = "ui.go_to"
+prompt_arg = "place.oldhouse_front"
+door_to = "oldhouse_front:door"
+marker_height = 190.0
+reach = 44.0
+
+[node name="Thomas" type="Node2D" parent="."]
+position = Vector2(448, 372)
+script = ExtResource("2_entity")
+id = "thomas"
+art = "thomas"
+label = "person_thomas.name"
+in_mind = false
+prompt = "ui.talk"
+hide_below = 38.0
+reach = 70.0
+
+[node name="InnerDoor" type="Node2D" parent="."]
+position = Vector2(590, 372)
+script = ExtResource("2_entity")
+id = "inner_door"
+kind = "ob"
+prompt = "ui.go_to"
+prompt_arg = "place.quiet_room"
+door_to = "quiet_room:start"
+marker_height = 190.0
+reach = 44.0

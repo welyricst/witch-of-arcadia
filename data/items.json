@@ -1,0 +1,72 @@
+[
+ {
+  "id": "item_01",
+  "name": "item_01.name",
+  "desc": "item_01.desc",
+  "source": "s1_07",
+  "locked": false
+ },
+ {
+  "id": "item_02",
+  "name": "item_02.name",
+  "desc": "item_02.desc",
+  "source": "s1_14",
+  "locked": false
+ },
+ {
+  "id": "item_03",
+  "name": "item_03.name",
+  "desc": "item_03.desc",
+  "source": "s1_10",
+  "locked": false
+ },
+ {
+  "id": "item_04",
+  "name": "item_04.name",
+  "desc": "item_04.desc",
+  "source": "s4_12",
+  "locked": false
+ },
+ {
+  "id": "item_05",
+  "name": "item_05.name",
+  "desc": "item_05.desc",
+  "source": "s4_13",
+  "locked": false
+ },
+ {
+  "id": "item_06",
+  "name": "item_06.name",
+  "desc": "item_06.desc",
+  "source": "s5_04",
+  "locked": false
+ },
+ {
+  "id": "item_07",
+  "name": "item_07.name",
+  "desc": "item_07.desc",
+  "source": "s5_05",
+  "locked": false
+ },
+ {
+  "id": "item_08",
+  "name": "item_08.name",
+  "desc": "item_08.desc",
+  "source": "s5_08",
+  "locked": false
+ },
+ {
+  "id": "item_09",
+  "name": "item_09.name",
+  "desc": "item_09.desc",
+  "source": "s5_16",
+  "locked": false
+ },
+ {
+  "id": "item_10",
+  "name": "item_10.name",
+  "desc": "item_10.desc",
+  "source": "s3_10n2",
+  "locked": false
+ }
+]

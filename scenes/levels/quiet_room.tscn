@@ -1,0 +1,39 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/quiet_room.gd" id="1_level"]
+[ext_resource type="Script" path="res://scripts/entity.gd" id="2_entity"]
+
+[node name="QuietRoom" type="Node2D"]
+script = ExtResource("1_level")
+ground = "wood"
+bg_real = "quiet_real"
+bg_mind = "quiet_mind"
+bgm = "town"
+
+[node name="Spawns" type="Node2D" parent="."]
+
+[node name="start" type="Marker2D" parent="Spawns"]
+position = Vector2(130, 372)
+
+[node name="arch" type="Marker2D" parent="Spawns"]
+position = Vector2(560, 372)
+
+[node name="Desk" type="Node2D" parent="."]
+position = Vector2(300, 372)
+script = ExtResource("2_entity")
+id = "desk"
+kind = "ob"
+in_mind = false
+marker_height = 96.0
+reach = 50.0
+
+[node name="Arch" type="Node2D" parent="."]
+position = Vector2(588, 372)
+script = ExtResource("2_entity")
+id = "arch"
+kind = "ob"
+in_real = false
+prompt = "ui.go_to"
+prompt_arg = "place.street"
+marker_height = 200.0
+reach = 46.0
