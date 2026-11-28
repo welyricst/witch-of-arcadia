@@ -1230,20 +1230,27 @@ func _build_dev() -> void:
 	_dev = PanelContainer.new()
 	_dev.position = Vector2(VIEW.x - 190, 20)
 	_dev.visible = false
+	# 关卡多，菜单可以滚动；常用的两个按钮放最上面
+	var scroll := ScrollContainer.new()
+	scroll.custom_minimum_size = Vector2(170, VIEW.y - 40)
+	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	_dev.add_child(scroll)
 	var col := VBoxContainer.new()
-	_dev.add_child(col)
+	scroll.add_child(col)
+	_dev_button(col, "给全部收集物", func() -> void:
+		for id in Game.item_order:
+			Game.add_item(id, true))
+	_dev_button(col, "解锁切换", func() -> void: Game.switch_unlocked = true)
 	var dir := DirAccess.open("res://scenes/levels")
 	if dir:
-		for f in dir.get_files():
+		for raw in dir.get_files():
+			# 导出包里场景文件带 .remap 后缀（网页调试版排查时发现列表是空的）
+			var f := raw.trim_suffix(".remap")
 			if f.ends_with(".tscn"):
 				var path := "res://scenes/levels/" + f
 				_dev_button(col, "去 " + f.get_basename(), func() -> void:
 					_dev.visible = false
 					change_level(path, "start"))
-	_dev_button(col, "给全部收集物", func() -> void:
-		for id in Game.item_order:
-			Game.add_item(id, true))
-	_dev_button(col, "解锁切换", func() -> void: Game.switch_unlocked = true)
 	_root.add_child(_dev)
 
 

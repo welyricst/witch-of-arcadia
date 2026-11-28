@@ -160,7 +160,7 @@ static func stage() -> Dictionary:
 	# 第五段：引开执事上二楼
 	if not Game.flag("deacons_gone"):
 		if not Game.seen("s5_02"):
-			return {"quest": "q.upstairs", "targets": [["street", "stairs", A]]}
+			return {"quest": "q.upstairs", "targets": [["street", "stairs", M]]}
 		# 看到守卫以后才冒出“引开守卫”这条支线
 		return {"quest": "q.upstairs", "targets": [["street", "alarm", R]], "subs": [["q.s_guards", false]]}
 	if not Game.seen("s5_08") or not Game.seen("s3_52"):

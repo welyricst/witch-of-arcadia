@@ -16,4 +16,8 @@ func interact(e: Entity) -> void:
 		if not Game.flag("power_on"):
 			await Story.play("x_missing_look")
 			return
+		# 第三段全部查完才进库房：库房里的笔记、虚影都要先认识这些人才看得懂（试玩反馈 11/28，有人先下来了谁都不认识）。
+		if not Guide.seg3_done():
+			await Story.play("x_missing_look")
+			return
 		go("lab:door")

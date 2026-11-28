@@ -61,7 +61,8 @@ func _refresh() -> void:
 	alarm.talk_real = Game.seen("s5_02") and not Game.flag("alarm")
 	# 楼梯：前面的事（第三段、地下室）都查完了才去管楼上。
 	var upstairs := Game.flag("deacons_gone") or (Game.seen("s4_15") and Guide.seg3_done())
-	entity("stairs").talk_real = upstairs
+	# “两名黑袍执事”（s5_01）只在阿卡迪亚里看：现实里他们只是穿制服的学生，执事跑开之前现实里楼梯口不出交互点（策划 11/28）。
+	entity("stairs").talk_real = Game.flag("deacons_gone")
 	entity("stairs").talk_mind = upstairs
 	if Game.flag("alarm") and alarm.art != "alarm_real_on":
 		alarm.set_art("alarm_real_on", "alarm_mind_on")
@@ -223,6 +224,10 @@ func interact(e: Entity) -> void:
 			if Game.world == Game.MIND:
 				await Story.play("s3_22")
 			elif not Game.flag("firedoor_open"):
+				# 广场还没去（帕特、叙事者都没见过）先不放下地下室：不然地下室里提到的人一个都不认识（试玩反馈 11/28）。
+				if not Game.seen("s3_16"):
+					await Story.play("x_missing_look")
+					return
 				await Story.play("s3_23")
 				Game.set_flag("firedoor_open")
 				Game.sfx("lock_tinker")
