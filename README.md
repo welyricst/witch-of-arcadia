@@ -9,6 +9,8 @@ a dreamlike world that overlays it: the background and everyone's clothes change
 Investigate both worlds, gather evidence, and face the Witch of Arcadia in a courtroom showdown.
 About 45 minutes, linear, fully playable in English and Chinese (中文).
 
+**Play it on itch.io:** https://welyricst.itch.io/the-witch-of-arcadia (Windows)
+
 ## Controls
 
 | Key | Action |
