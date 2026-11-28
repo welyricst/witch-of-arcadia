@@ -77,6 +77,7 @@ func _set_state(s: String, immediate: bool) -> void:
 	_plate.texture = load(DIR + "plate_%s.png" % s)
 	_label.text = tr(&"ui.world_mind" if arc else &"ui.world_real")
 	_label.add_theme_color_override(&"font_color", Color(0.98, 0.86, 0.6) if arc else Color(0.78, 0.9, 0.97))
+	_fit_plate()
 
 
 ## 失灵：进旧图书馆以后到广播室第一次切换之前。像下界里的钟：两段切换动画首尾接起来一直转，
@@ -112,6 +113,7 @@ func _glitch(delta: float) -> void:
 		_plate.texture = load(DIR + "plate_%s.png" % s)
 		_label.text = tr(&"ui.world_mind" if arc else &"ui.world_real")
 		_label.add_theme_color_override(&"font_color", Color(0.98, 0.86, 0.6) if arc else Color(0.78, 0.9, 0.97))
+		_fit_plate()
 
 
 var _was_glitching := false
@@ -192,3 +194,23 @@ func _stop_tick() -> void:
 		_tick.stop()
 		_tick.queue_free()
 	_tick = null
+
+
+## 牌子按字宽自动加宽（以表盘中线为准往两边伸），字落在牌子深色区域的正中（策划 11/28：中文“阿卡迪亚”压出金边、字偏下）。
+const PLATE_H := 20.0
+const PLATE_Y := 59.0
+const LABEL_DY := -1.0
+const DIAL_MID := 32.0
+
+
+func _fit_plate() -> void:
+	var font := _label.get_theme_font(&"font")
+	var w := font.get_string_size(_label.text, HORIZONTAL_ALIGNMENT_LEFT, -1, 12).x
+	var pw := maxf(56.0, ceilf(w) + 14.0)
+	if int(pw) % 2 == 1:
+		pw += 1.0
+	_plate.size = Vector2(pw, PLATE_H)
+	_plate.position = Vector2(DIAL_MID - pw * 0.5, PLATE_Y)
+	_label.size = _plate.size
+	_label.position = _plate.position + Vector2(0.0, LABEL_DY)
+
