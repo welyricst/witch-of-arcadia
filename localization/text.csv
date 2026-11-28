@@ -359,6 +359,7 @@ x_wrong,……你拿这个出来，是想说明什么？,...What exactly are you
 x_wrong_2,这东西可什么都证明不了，侦探先生。,"That doesn't prove a single thing, Detective."
 x_wrong_3,或许阿卡迪亚确实需要一名小丑，而你的行为正配得上这个角色。,Perhaps Arcadia really did need a jester. You certainly play the part well.
 x_wrong_4,阿斯塔居然指望你来打破这里的平衡？真是令人发笑。,Asta seriously counted on you to break our balance? How laughable.
+x_wrong_asta,闹够了没有，时间紧迫，快把停机指令念出来！,"Are you done fooling around? We're out of time. Read the shutdown directive, now!"
 ui.talk,对话,Talk
 ui.look,调查,Look
 ui.enter,进入,Enter

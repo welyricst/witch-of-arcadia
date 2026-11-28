@@ -209,7 +209,11 @@ func _demand(need: String) -> void:
 			break
 		if got != "":
 			Game.sfx("court_wrong", -4.0)
-			await Story.play_ids([["x_wrong", "x_wrong_2", "x_wrong_3", "x_wrong_4"][wrong % 4]])
+			# 最后念停机指令（s6_09）之前选错：魔女已经垮了，换会长催一句（策划 11/28）
+			if first == "item_05":
+				await Story.play_ids(["x_wrong_asta"])
+			else:
+				await Story.play_ids([["x_wrong", "x_wrong_2", "x_wrong_3", "x_wrong_4"][wrong % 4]])
 			wrong += 1
 	Game.main.inventory.glow_item = ""
 	Game.demanding = false

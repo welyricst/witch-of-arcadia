@@ -3605,6 +3605,19 @@
     "type": "code"
    },
    "trigger_raw": ""
+  },
+  "x_wrong_asta": {
+   "who": "会长",
+   "name": "name.2",
+   "kind": "say",
+   "seg": "",
+   "scene": "",
+   "extra": true,
+   "mood": "严肃",
+   "trigger": {
+    "type": "code"
+   },
+   "trigger_raw": ""
   }
  },
  "chains": {
@@ -3912,6 +3925,9 @@
   ],
   "x_wrong_4": [
    "x_wrong_4"
+  ],
+  "x_wrong_asta": [
+   "x_wrong_asta"
   ]
  },
  "court": [
