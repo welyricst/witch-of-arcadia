@@ -343,8 +343,8 @@ func say(key: String, line: Dictionary, allow_present := false, instant := false
 		var h: float = pt["height"]
 		_portrait.texture = t
 		_portrait.size = Vector2(h * t.get_width() / float(t.get_height()), h)
-		# 立绘的底边对齐文字框的底边，不从框下面露出来。
-		_portrait.position = Vector2(PORTRAIT_X, BOX.end.y - h)
+		# 立绘的底边对齐文字框的底边，不从框下面露出来。向左加宽过的立绘往左挪多出来的那块，人还站在原处。
+		_portrait.position = Vector2(PORTRAIT_X - float(pt.get("pad", 0.0)) * h / float(t.get_height()), BOX.end.y - h)
 	if _avatar.visible:
 		_avatar.texture = Art.face(who)
 		_ring.queue_redraw()

@@ -374,7 +374,9 @@ func portrait(who: String, mood := "") -> Dictionary:
 	if t == null:
 		return {}
 	var f: Array = e.get("face", cfg.get("pt_face", [0, 0, t.get_width(), t.get_width()]))
-	return {"tex": t, "face": Rect2(f[0], f[1], f[2], f[3]), "height": float(cfg.get("pt_height", 320))}
+	# 向左加宽过的立绘（补长发，11/29）：左边多出 pad 个像素，裁头像的框跟着右移，对话框把图往左挪同样多
+	var pad := float(cfg.get("pt_pad_left", {}).get(file.get_file().get_basename(), 0))
+	return {"tex": t, "face": Rect2(f[0] + pad, f[1], f[2], f[3]), "height": float(cfg.get("pt_height", 320)), "pad": pad}
 
 
 ## 高清立绘缩小显示，要带 mipmap 才不会有锯齿。

@@ -10,7 +10,8 @@
   "pt_height：立绘显示多高（游戏画面像素）。交付的 3 倍图高 672，按一半显示，2 倍窗口下一个原生像素正好占 3 个屏幕像素。",
   "it：收集物编号 → 图标文件。bgm：背景音乐，成对的曲子写 real 和 mind 两首。",
   "voice：说话人 → 打字音（audio/sfx/ 里的名字，可以写几条轮流用）。名字里带着某个人的也算他的。voice_default：其余的人和旁白用的通用打字音。",
-  "pt 里每个人可以写 face：小头像从立绘（3 倍图）上裁哪一块 [x, y, 宽, 高]；没写的用 pt_face。"
+  "pt 里每个人可以写 face：小头像从立绘（3 倍图）上裁哪一块 [x, y, 宽, 高]；没写的用 pt_face。",
+  "pt_pad_left：立绘文件 → 左边比原来 160×224 的画布多出几个像素（3 倍图）。11/29 美术把长发被切掉的立绘向左加宽了；对话框按它把立绘往左挪，人站的位置不变，face 的裁切框也跟着右移。"
  ],
  "ground_y": 372,
  "stand_y": 390,
@@ -962,7 +963,7 @@
   },
   "ch_v05_hero_real_walk": {
    "file": "ch/ch_v05_hero_real_walk.png",
-   "frames": 6,
+   "frames": 8,
    "frame_w": 64,
    "frame_h": 64,
    "fps": 10.0,
@@ -1415,5 +1416,23 @@
   "担心": "worried",
   "平静": "calm",
   "无奈吐槽": "wry"
+ },
+ "pt_pad_left": {
+  "pt_asta_real_neutral": 72,
+  "pt_asta_real_serious": 72,
+  "pt_asta_real_sneer": 72,
+  "pt_asta_real_worried": 72,
+  "pt_enforcer_neutral": 72,
+  "pt_enforcer_angry": 72,
+  "pt_enforcer_shaken": 72,
+  "pt_laplace_neutral": 72,
+  "pt_laplace_calm": 72,
+  "pt_laplace_downcast": 72,
+  "pt_laplace_angry": 72,
+  "pt_laplace_shaken": 72,
+  "pt_laplace_crying": 72,
+  "pt_laplace_glare": 72,
+  "pt_laplace_broken": 72,
+  "pt_laplace_student_neutral": 72
  }
 }
