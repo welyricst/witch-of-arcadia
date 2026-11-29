@@ -84,6 +84,8 @@ func _ready() -> void:
 	if label != "":
 		_name = Label.new()
 		_name.text = tr(label)
+		# 物件是 Node2D，界面主题传不下来：像素字要自己指定（和右上角怀表同一个问题）
+		_name.add_theme_font_override(&"font", load(Main.FONT_PATH))
 		_name.add_theme_font_size_override(&"font_size", 12)
 		_name.add_theme_color_override(&"font_color", Color(0.92, 0.92, 0.95))
 		_name.add_theme_color_override(&"font_outline_color", Color(0.05, 0.05, 0.08))

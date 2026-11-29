@@ -60,6 +60,8 @@ func _ready() -> void:
 	_label.position = Vector2(4, 60)
 	_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	# 怀表是 Node2D，界面主题传不下来：像素字要自己指定（不然退回默认字体，中文落到系统黑体，11/29 策划发现）
+	_label.add_theme_font_override(&"font", load(Main.FONT_PATH))
 	_label.add_theme_font_size_override(&"font_size", 12)
 	add_child(_label)
 	_set_state(_world_key(), true)
