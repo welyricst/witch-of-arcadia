@@ -6,10 +6,10 @@ The Witch of Arcadia: Where the Bitter Fades
 
 
 策划 / 编剧
-水母
+可能是水月
 
 程序
-水母
+可能是水月
 
 人物美术
 无聊　梅林
@@ -18,10 +18,10 @@ The Witch of Arcadia: Where the Bitter Fades
 无聊　梅林
 
 音效设计 / 录音
-水母　无聊
+可能是水月　无聊
 
 英文本地化
-水母
+可能是水月
 
 使用 Claude Code 和 Codex 辅助制作
 
@@ -62,8 +62,13 @@ Font: Fusion Pixel by TakWolf（SIL OFL 1.1）
 
 特别感谢
 
+AyulsaAleDuck
+bright
 fish40
+kiomo
+狼白粥
 拉普拉斯
+小源
 
 
 
